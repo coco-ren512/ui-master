@@ -1,0 +1,7 @@
+interface:
+  display_name: "Style Direction Generator"
+  short_description: "Analyze competitors, references, style packs, assets, and rule overlays."
+  brand_color: "#6D5EF6"
+  default_prompt: "Use $style-direction-generator to analyze app competitors, extract reference-image style packs, define asset style systems, apply relevant rule overlays, and produce a visual direction brief."
+policy:
+  allow_implicit_invocation: true

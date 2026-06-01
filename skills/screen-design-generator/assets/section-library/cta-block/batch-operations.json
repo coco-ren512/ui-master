@@ -1,0 +1,11 @@
+{
+  "section": "cta-block",
+  "parentPlaceholder": "{{parentId}}",
+  "operations": [
+    "cta=I(\"{{parentId}}\",{type:\"frame\",name:\"CTA Block\",layout:\"vertical\",gap:10,padding:18,width:\"fill_container\",cornerRadius:22,fill:\"$color.surface.card\"})",
+    "title=I(cta,{type:\"text\",content:\"{{title}}\",fontSize:18,fontWeight:\"semibold\",textColor:\"$color.text.primary\"})",
+    "helper=I(cta,{type:\"text\",content:\"{{helperText}}\",fontSize:14,textColor:\"$color.text.secondary\"})",
+    "button=I(cta,{type:\"frame\",name:\"Primary Button\",layout:\"horizontal\",padding:14,width:\"fill_container\",height:48,cornerRadius:16,fill:\"$color.action.primary\"})",
+    "buttonLabel=I(button,{type:\"text\",content:\"{{buttonLabel}}\",fontSize:16,fontWeight:\"semibold\",textColor:\"$color.text.onAction\"})"
+  ]
+}

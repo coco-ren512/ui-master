@@ -1,0 +1,26 @@
+{
+  "compact": {
+    "spacingMultiplier": 0.75,
+    "sectionGap": 12,
+    "cardPadding": 14,
+    "headlineSize": 22,
+    "bodySize": 13,
+    "useWhen": "数据多、任务多、效率优先"
+  },
+  "medium": {
+    "spacingMultiplier": 1,
+    "sectionGap": 16,
+    "cardPadding": 16,
+    "headlineSize": 28,
+    "bodySize": 15,
+    "useWhen": "默认首页、稳妥方案"
+  },
+  "loose": {
+    "spacingMultiplier": 1.25,
+    "sectionGap": 22,
+    "cardPadding": 22,
+    "headlineSize": 34,
+    "bodySize": 16,
+    "useWhen": "风格化表达、0-1 首屏"
+  }
+}

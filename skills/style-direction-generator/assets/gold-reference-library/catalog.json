@@ -1,0 +1,218 @@
+{
+  "version": "0.2.0",
+  "purpose": "精选审美天花板参考。生成前必须匹配 1-2 个黄金参考并贴着复刻 DNA。",
+  "seeded": "2026-05-21",
+  "updated": "2026-05-22",
+  "sources": {
+    "seed": "用户提供的 4 张参考（image pending）",
+    "mobbin-archive": "用户整理的 Mobbin iOS 分类截图归档；每条 ref 已落地 screen.png 视觉锚点"
+  },
+  "taste_profile": {
+    "note": "基于用户 4 张种子参考 + Mobbin 归档精选提炼的审美倾向",
+    "traits": [
+      "大胆饱和色块（color-blocking，非渐变浑色）",
+      "3D / 维度元素（渲染物体、glossy 图标、等距角色）",
+      "酸橙绿 / acid lime / 薄荷绿偏好（多次出现的签名色）",
+      "高对比底（暖奶油 / 暖米 或 纯黑沉浸）",
+      "粗壮 chunky 字体 + 数字大小分级；serif 标题点睛",
+      "单签名色克制贯穿（颜色服务功能/信息，非装饰）",
+      "playful-premium：年轻有活力但有工艺克制"
+    ],
+    "anti_patterns": [
+      "渐变堆色 / 满屏彩虹",
+      "细线默认图标（线框感）",
+      "浑浊中间调",
+      "系统默认字的平庸感",
+      "颜色当装饰而非信息/功能"
+    ]
+  },
+  "tone_clusters": {
+    "bold-colorblock": ["payout-bold-fintech", "howwefeel-emotion-grid"],
+    "soft-pastel-3d": ["wellness-3d-soft", "headspace-warm-blob", "gentler-soft-data"],
+    "playful-3d-learning": ["duolingo-chunky-playful", "brilliant-playful-3d"],
+    "editorial-premium": ["fable-editorial-club", "perplexity-clean-teal"],
+    "warm-minimal": ["headway-warm-onboard", "arc-minimal-indigo"],
+    "dark-immersive": ["study-acid-dark", "camera-holographic-dark", "howwefeel-emotion-grid", "stoic-mono-calm"]
+  },
+  "refs": [
+    {
+      "id": "payout-bold-fintech",
+      "name": "Payout 大胆色块 fintech",
+      "industry": ["fintech", "payments", "wallet", "split-money"],
+      "tone": ["bold", "playful-premium", "youthful"],
+      "signature": "色块分区 + 酸橙绿签名 + 大箭头 + 深胶囊底栏",
+      "bg_mode": "cream",
+      "dna": "refs/payout-bold-fintech/dna.md",
+      "image": "refs/payout-bold-fintech/screen.jpg",
+      "image_status": "pending",
+      "source": "seed",
+      "derived_pack": "bold-colorblock-fintech"
+    },
+    {
+      "id": "wellness-3d-soft",
+      "name": "Wellness 柔和 3D 粉彩",
+      "industry": ["wellness", "fitness", "schedule", "habit"],
+      "tone": ["soft", "friendly", "playful", "approachable"],
+      "signature": "3D 抽象物体 hero + 粉彩色块 + 日期 chip + 白卡留白",
+      "bg_mode": "light-pastel",
+      "dna": "refs/wellness-3d-soft/dna.md",
+      "image": "refs/wellness-3d-soft/screen.png",
+      "image_status": "pending",
+      "source": "seed"
+    },
+    {
+      "id": "study-acid-dark",
+      "name": "Study 酸橙绿暗黑",
+      "industry": ["education", "study", "ai-tools", "utility"],
+      "tone": ["bold", "energetic", "youthful", "dark", "techy"],
+      "signature": "酸橙绿 on 纯黑 + 3D 维度图标色块 + 中央 FAB",
+      "bg_mode": "pure-black",
+      "dna": "refs/study-acid-dark/dna.md",
+      "image": "refs/study-acid-dark/screen.jpg",
+      "image_status": "pending",
+      "source": "seed"
+    },
+    {
+      "id": "camera-holographic-dark",
+      "name": "!Camera 全息 glossy 暗黑",
+      "industry": ["camera", "creative-tools", "pro-utility"],
+      "tone": ["premium-dark", "iridescent", "glossy", "indie-cool"],
+      "signature": "全息渐变 hero + glossy 3D 图标 + 深色 list",
+      "bg_mode": "pure-black",
+      "dna": "refs/camera-holographic-dark/dna.md",
+      "image": "refs/camera-holographic-dark/screen.jpg",
+      "image_status": "pending",
+      "source": "seed"
+    },
+    {
+      "id": "duolingo-chunky-playful",
+      "name": "Duolingo 圆粗 playful gamified",
+      "industry": ["education", "language", "gamified-learning", "kids-friendly"],
+      "tone": ["playful", "energetic", "friendly", "mass-market"],
+      "signature": "Feather 圆粗字 + 签名绿 + 按钮实色厚底边 + 角色插画 + 圆角 chip",
+      "bg_mode": "white",
+      "dna": "refs/duolingo-chunky-playful/dna.md",
+      "image": "refs/duolingo-chunky-playful/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#FFFFFF", "#58CC02", "#79D832", "#CE82FF", "#1CB0F6", "#3C3C3C"]
+    },
+    {
+      "id": "fable-editorial-club",
+      "name": "Fable 编辑部书俱乐部",
+      "industry": ["education", "reading", "books", "community", "content"],
+      "tone": ["editorial", "premium", "warm", "literary", "refined"],
+      "signature": "serif 标题 + 全幅写实摄影 hero + 下划线 tab + 近黑 pill CTA",
+      "bg_mode": "cool-white",
+      "dna": "refs/fable-editorial-club/dna.md",
+      "image": "refs/fable-editorial-club/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#F9F9F9", "#EDF4F6", "#5E597B", "#422E34", "#1A1A1A"]
+    },
+    {
+      "id": "brilliant-playful-3d",
+      "name": "Brilliant 趣味 3D 学习",
+      "industry": ["education", "stem", "interactive-courses", "self-learning"],
+      "tone": ["playful-premium", "smart", "friendly", "energetic"],
+      "signature": "彩色 3D 学科物体 + 签名紫 + 全大写路径标签 + 近黑 pill CTA",
+      "bg_mode": "white",
+      "dna": "refs/brilliant-playful-3d/dna.md",
+      "image": "refs/brilliant-playful-3d/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#FFFFFF", "#7C5CFC", "#2BCD5B", "#C8631E", "#FDFEE9", "#2B2B2B"]
+    },
+    {
+      "id": "headway-warm-onboard",
+      "name": "Headway 暖奶油引导",
+      "industry": ["education", "book-summaries", "self-growth", "micro-learning"],
+      "tone": ["warm", "friendly", "calm-premium", "approachable"],
+      "signature": "暖奶油底 + 粗黑大标题(关键词蓝高亮) + 超大留白 + 全宽蓝 pill",
+      "bg_mode": "warm-cream",
+      "dna": "refs/headway-warm-onboard/dna.md",
+      "image": "refs/headway-warm-onboard/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#FEF8F3", "#2D64EF", "#E8852B", "#0E0E0E"]
+    },
+    {
+      "id": "headspace-warm-blob",
+      "name": "Headspace 暖橙 blob 亲和",
+      "industry": ["wellness", "meditation", "mindfulness", "mental-health"],
+      "tone": ["warm", "friendly", "playful-premium", "reassuring"],
+      "signature": "有机波浪分区 + 笑脸 blob / 3D 等距角色 + 圆润粗标题 + 蓝 pill CTA",
+      "bg_mode": "warm-orange / white",
+      "dna": "refs/headspace-warm-blob/dna.md",
+      "image": "refs/headspace-warm-blob/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#FFB717", "#FDA341", "#F0792E", "#2B5CE6", "#0A1FE6", "#FFFFFF"]
+    },
+    {
+      "id": "gentler-soft-data",
+      "name": "Gentler Streak 暖土柔和数据",
+      "industry": ["wellness", "fitness", "activity-tracking", "health-data"],
+      "tone": ["soft", "premium", "earthy", "calm", "gentle"],
+      "signature": "暖米底 + 径向光晕 hero + 大小分级暖橙数字 + 日期 strip + 橙 pill",
+      "bg_mode": "warm-sand",
+      "dna": "refs/gentler-soft-data/dna.md",
+      "image": "refs/gentler-soft-data/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#F1EFEA", "#EADABA", "#CC8341", "#AF5C3A", "#994E37", "#000000"]
+    },
+    {
+      "id": "howwefeel-emotion-grid",
+      "name": "How We Feel 暗黑情绪色块网格",
+      "industry": ["wellness", "mood-tracking", "mental-health", "journaling"],
+      "tone": ["dark", "expressive", "color-coded", "calm-modern", "premium"],
+      "signature": "纯黑底 + 大小不一实色情绪圆(色相映射) + 选中放大 + dark pill + 白圆 FAB",
+      "bg_mode": "pure-black",
+      "dna": "refs/howwefeel-emotion-grid/dna.md",
+      "image": "refs/howwefeel-emotion-grid/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#030003", "#45F8A0", "#60FCA3", "#1DF0A3", "#FCEB66", "#D1F886"]
+    },
+    {
+      "id": "stoic-mono-calm",
+      "name": "stoic. 极简单色冥想",
+      "industry": ["wellness", "journaling", "mood", "mindfulness"],
+      "tone": ["minimal", "calm", "premium", "restrained", "mono"],
+      "signature": "纯黑底 + 单一柔蓝(仅数据) + 小写 serif 标题 + 全大写分区标签 + 中央 FAB",
+      "bg_mode": "pure-black",
+      "dna": "refs/stoic-mono-calm/dna.md",
+      "image": "refs/stoic-mono-calm/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#000000", "#111111", "#1A1A1A", "#6FA8C7", "#FFFFFF", "#8A8F95"]
+    },
+    {
+      "id": "arc-minimal-indigo",
+      "name": "Arc Search 极简靛蓝",
+      "industry": ["ai", "browser", "search", "utility", "tools"],
+      "tone": ["minimal", "friendly", "modern", "clean"],
+      "signature": "纯白底 + 粗斜体混排标题 + 单一电光靛强调 + 底部柔紫渐隐 + 全宽靛 pill",
+      "bg_mode": "white",
+      "dna": "refs/arc-minimal-indigo/dna.md",
+      "image": "refs/arc-minimal-indigo/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#FFFFFF", "#FBF2FE", "#E7E7FB", "#2F3AFE", "#1A1A1A"]
+    },
+    {
+      "id": "perplexity-clean-teal",
+      "name": "Perplexity 暖白 paper 单青",
+      "industry": ["ai", "search", "answer-engine", "knowledge", "tools"],
+      "tone": ["clean", "editorial", "trustworthy", "modern"],
+      "signature": "Paper 暖白底 + 单一深青强调 + 细分隔线高密度信息 + 图文卡 + 底部输入条",
+      "bg_mode": "warm-white / offblack",
+      "dna": "refs/perplexity-clean-teal/dna.md",
+      "image": "refs/perplexity-clean-teal/screen.png",
+      "image_status": "ready",
+      "source": "mobbin-archive",
+      "palette": ["#FCFCF9", "#20808D", "#20B8CD", "#091717", "#E8E8E4"]
+    }
+  ]
+}

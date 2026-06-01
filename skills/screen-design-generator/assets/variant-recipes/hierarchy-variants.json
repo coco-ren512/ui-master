@@ -1,0 +1,18 @@
+{
+  "template-default": {
+    "description": "按首页骨架默认顺序组织，适合稳妥版。",
+    "order": ["nav-bar", "hero", "data-card", "card-grid", "cta-block", "tab-bar"]
+  },
+  "hero-led": {
+    "description": "放大 hero 和主 CTA，适合风格化版。",
+    "order": ["nav-bar", "hero", "cta-block", "data-card", "card-grid", "tab-bar"]
+  },
+  "grid-led": {
+    "description": "把多项状态或快捷操作前置，适合异维度版。",
+    "order": ["nav-bar", "card-grid", "data-card", "cta-block", "hero", "tab-bar"]
+  },
+  "task-led": {
+    "description": "把主任务入口前置，适合记录、创建、转账等强任务首页。",
+    "order": ["nav-bar", "cta-block", "hero", "card-grid", "data-card", "tab-bar"]
+  }
+}

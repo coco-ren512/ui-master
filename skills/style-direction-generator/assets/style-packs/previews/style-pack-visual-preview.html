@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Candidate Style Packs Visual Preview</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #151518;
+      --muted: #696970;
+      --line: #e7e7ec;
+      --paper: #f8f8f3;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(180, 225, 255, 0.34), transparent 32%),
+        radial-gradient(circle at 94% 6%, rgba(255, 214, 232, 0.42), transparent 30%),
+        var(--paper);
+      color: var(--ink);
+    }
+    main {
+      width: min(1380px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 38px 0 70px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: end;
+      padding: 28px;
+      border: 1px solid rgba(20, 20, 20, 0.08);
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 24px 70px rgba(30, 30, 30, 0.08);
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 5vw, 72px);
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+    .lede {
+      max-width: 820px;
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 0 12px;
+      border: 1px solid rgba(20, 20, 20, 0.08);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      color: #343438;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .legend {
+      width: 310px;
+      display: grid;
+      gap: 10px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: #fff;
+    }
+    .legend-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 800;
+    }
+    .legend-row {
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .legend-row b { color: #1f1f24; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .card {
+      display: grid;
+      grid-template-rows: auto auto auto auto auto 1fr auto;
+      gap: 14px;
+      min-height: 760px;
+      padding: 18px;
+      border: 1px solid rgba(20, 20, 20, 0.08);
+      border-radius: 26px;
+      background: var(--card);
+      box-shadow: 0 18px 46px rgba(20, 20, 20, 0.06);
+    }
+    .topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .id {
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+    }
+    .priority {
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: #111;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .priority.p1 { background: #435066; }
+    .priority.p2 { background: #8a6a14; }
+    .title {
+      margin: 0;
+      font-size: 23px;
+      line-height: 1.16;
+      letter-spacing: 0;
+    }
+    .slug {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 34px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.07);
+      border-radius: 14px;
+    }
+    .stage {
+      display: grid;
+      grid-template-columns: 138px minmax(0, 1fr);
+      gap: 14px;
+      align-items: stretch;
+    }
+    .phone {
+      min-height: 252px;
+      padding: 10px;
+      border-radius: 30px;
+      background: #111;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 18px 42px rgba(0, 0, 0, 0.16);
+    }
+    .screen {
+      position: relative;
+      overflow: hidden;
+      min-height: 232px;
+      border-radius: 22px;
+      background: var(--bg);
+      color: var(--ink-local);
+    }
+    .status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px 6px;
+      font-size: 9px;
+      font-weight: 800;
+      opacity: 0.82;
+    }
+    .status-dots {
+      display: flex;
+      gap: 3px;
+    }
+    .status-dots span {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: currentColor;
+      opacity: 0.75;
+    }
+    .mini-content {
+      position: relative;
+      display: grid;
+      gap: 8px;
+      padding: 8px 12px 54px;
+    }
+    .mini-title {
+      font-size: 15px;
+      line-height: 1.05;
+      font-weight: 850;
+      letter-spacing: 0;
+    }
+    .mini-sub {
+      width: 72%;
+      height: 7px;
+      border-radius: 999px;
+      background: currentColor;
+      opacity: 0.16;
+    }
+    .mini-chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .mini-chip {
+      height: 18px;
+      min-width: 38px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--accent) 18%, white);
+      border: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+    }
+    .mini-card {
+      min-height: 54px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--ink-local) 9%, transparent);
+      box-shadow: 0 10px 24px rgba(10, 10, 10, 0.06);
+    }
+    .mini-card.split {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 8px;
+      padding: 8px;
+    }
+    .thumb {
+      border-radius: calc(var(--radius) - 4px);
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+    .lines {
+      display: grid;
+      gap: 6px;
+      align-content: center;
+    }
+    .line {
+      height: 7px;
+      border-radius: 999px;
+      background: currentColor;
+      opacity: 0.12;
+    }
+    .line.short { width: 58%; }
+    .bottom-nav {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 10px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 38px;
+      border-radius: 999px;
+      background: var(--nav);
+      border: 1px solid color-mix(in srgb, var(--ink-local) 9%, transparent);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+    }
+    .bottom-nav svg {
+      width: 18px;
+      height: 18px;
+      color: var(--ink-local);
+      opacity: 0.55;
+    }
+    .bottom-nav svg.active {
+      color: var(--accent);
+      opacity: 1;
+    }
+    .photo-tiles {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    .photo-tiles div {
+      min-height: 64px;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+    .photo-tiles div:nth-child(2) { min-height: 92px; filter: hue-rotate(28deg); }
+    .photo-tiles div:nth-child(3) { min-height: 82px; filter: hue-rotate(-24deg); }
+    .avatar-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .avatar {
+      width: 30px;
+      height: 30px;
+      border: 2px solid var(--surface);
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    }
+    .hero-panel {
+      min-height: 108px;
+      border-radius: var(--radius);
+      background:
+        radial-gradient(circle at 78% 20%, color-mix(in srgb, var(--accent2) 80%, white), transparent 38%),
+        linear-gradient(135deg, color-mix(in srgb, var(--accent) 86%, black), color-mix(in srgb, var(--accent2) 72%, white));
+    }
+    .metric-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .metric {
+      min-height: 44px;
+      border-radius: calc(var(--radius) - 2px);
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--ink-local) 8%, transparent);
+    }
+    .icon-specimen {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      align-content: start;
+      padding: 12px;
+      border-radius: 20px;
+      background: color-mix(in srgb, var(--bg) 48%, white);
+      border: 1px solid rgba(20, 20, 20, 0.08);
+    }
+    .icon-tile {
+      display: grid;
+      place-items: center;
+      min-height: 48px;
+      border-radius: var(--icon-radius);
+      background: var(--icon-bg);
+      color: var(--icon-color);
+      border: var(--icon-border);
+      box-shadow: var(--icon-shadow);
+    }
+    .icon-tile svg {
+      width: 25px;
+      height: 25px;
+      overflow: visible;
+    }
+    .info {
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .info b { color: #222; }
+    .deep-panel {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      padding: 10px;
+      border-radius: 18px;
+      background: #fafaf7;
+      border: 1px solid rgba(20, 20, 20, 0.07);
+    }
+    .deep-item {
+      min-height: 68px;
+      padding: 10px;
+      border-radius: 14px;
+      background: #fff;
+      border: 1px solid rgba(20, 20, 20, 0.06);
+    }
+    .deep-item b {
+      display: block;
+      margin-bottom: 5px;
+      color: #1f1f24;
+      font-size: 11px;
+      line-height: 1.2;
+    }
+    .deep-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.45;
+    }
+    .asset-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+    }
+    .asset-token {
+      min-height: 34px;
+      border-radius: var(--asset-radius);
+      background: var(--asset-bg);
+      border: var(--asset-border);
+      box-shadow: var(--asset-shadow);
+    }
+    .asset-token:nth-child(2) {
+      background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 70%, white), var(--accent2));
+    }
+    .asset-token:nth-child(3) {
+      background: color-mix(in srgb, var(--accent2) 32%, white);
+    }
+    .asset-token:nth-child(4) {
+      background: color-mix(in srgb, var(--accent) 16%, white);
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chip {
+      padding: 6px 9px;
+      border-radius: 999px;
+      background: #f4f4f0;
+      color: #3f3f45;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    @media (max-width: 760px) {
+      main { width: min(100% - 20px, 1380px); padding-top: 18px; }
+      .hero { grid-template-columns: 1fr; padding: 20px; border-radius: 24px; }
+      .legend { width: 100%; }
+      .grid { grid-template-columns: 1fr; }
+      .stage { grid-template-columns: 1fr; }
+      .deep-panel { grid-template-columns: 1fr; }
+      .phone { width: min(190px, 100%); margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="badge-row">
+          <span class="badge">正式库预览</span>
+          <span class="badge">36 style packs / 26 curated packs</span>
+          <span class="badge">icon specimen</span>
+          <span class="badge">component grammar</span>
+          <span class="badge">asset rules</span>
+        </div>
+        <h1>Style Packs Preview</h1>
+        <p class="lede">这版不只看色板：每个正式可选方向都带一个移动端小片段、4 个 icon 样张、组件语法、布局规则、资产语言、动效气质和禁用项。这里的 icon 是风格提炼样张，不是最终生产图标，也不复制任何第三方图标。</p>
+      </div>
+      <aside class="legend">
+        <p class="legend-title">怎么看这页</p>
+        <div class="legend-row"><b>左侧手机</b><span>看布局密度、surface、导航和内容层次。</span></div>
+        <div class="legend-row"><b>右侧图标</b><span>看线宽、填充、圆角、状态、贴纸或像素感。</span></div>
+        <div class="legend-row"><b>规则面板</b><span>看组件、布局、资产、动效、禁用项能否沉淀成库。</span></div>
+        <div class="legend-row"><b>P0/P1/P2</b><span>P0 更适合优先加入正式风格库。</span></div>
+      </aside>
+    </section>
+
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <script>
+    const packs = [
+      { id: "01", p: "P0", slug: "airy-liquid-ios", name: "空气感 Liquid iOS", bg: "#f5f9ff", surface: "rgba(255,255,255,.72)", nav: "rgba(255,255,255,.78)", ink: "#14161a", accent: "#5fa8ff", accent2: "#d8ecff", radius: "18px", icon: "line", layout: "glass", best: "主流消费、生活方式、轻工具", note: "2px rounded line，active 用轻填充或玻璃底。", tags: ["Apple", "Liquid", "roomy"] },
+      { id: "02", p: "P0", slug: "bright-colorblock-creator", name: "明快色块创作者", bg: "#ffffff", surface: "#f8f8f5", nav: "#111", ink: "#111111", accent: "#c5b0f4", accent2: "#dceeb1", radius: "16px", icon: "boldLine", layout: "colorblock", best: "创作工具、AI 生成、模板社区", note: "粗圆线 + 少量 filled glyph，工具按钮单色。", tags: ["Figma", "Canva", "creator"] },
+      { id: "03", p: "P0", slug: "photo-led-lifestyle", name: "图片驱动生活方式", bg: "#fffdf9", surface: "#ffffff", nav: "rgba(255,255,255,.92)", ink: "#222222", accent: "#ff385c", accent2: "#f4c3a4", radius: "16px", icon: "line", layout: "photo", best: "旅行、本地生活、发现、收藏", note: "收藏、分享、定位、筛选必须有 active/pressed。", tags: ["Airbnb", "Pinterest", "photo"] },
+      { id: "04", p: "P0", slug: "social-spark-genz", name: "年轻社交火花", bg: "#ffffff", surface: "#f7f5ff", nav: "#ffffff", ink: "#202124", accent: "#7c5cff", accent2: "#ff6bcb", radius: "18px", icon: "filled", layout: "social", best: "兴趣 pods、即时动态、轻社交", note: "filled-soft tab + sticker action，active 可带色块底。", tags: ["Gen Z", "status", "reaction"] },
+      { id: "05", p: "P0", slug: "friendly-learning-streak", name: "友好学习打卡", bg: "#fbfff4", surface: "#ffffff", nav: "#ffffff", ink: "#22301d", accent: "#58cc02", accent2: "#ffd84d", radius: "18px", icon: "duotone", layout: "streak", best: "学习、考试、习惯、训练营", note: "duotone rounded，locked/done/current 状态完整。", tags: ["Duolingo", "streak", "badge"] },
+      { id: "06", p: "P0", slug: "soft-ai-companion", name: "柔和 AI 陪伴", bg: "#fbf7f2", surface: "#ffffff", nav: "rgba(255,255,255,.82)", ink: "#25211f", accent: "#d97757", accent2: "#a7c7ff", radius: "20px", icon: "spark", layout: "chat", best: "AI 助手、推荐、health/learning coach", note: "rounded line + gentle sparkle，AI 状态用 breathing dot。", tags: ["Claude", "warm AI", "coach"] },
+      { id: "07", p: "P0", slug: "glass-agent-command", name: "玻璃感智能控制台", bg: "#0d1224", surface: "rgba(255,255,255,.10)", nav: "rgba(255,255,255,.12)", ink: "#f7f9ff", accent: "#58a6ff", accent2: "#8b5cf6", radius: "18px", icon: "precision", layout: "command", best: "AI agent、搜索、任务编排", note: "precision line，agent 状态 glyph 和工具 grid 统一。", tags: ["glass", "agent", "command"] },
+      { id: "08", p: "P0", slug: "bento-productivity", name: "Bento 生产力", bg: "#f6f7fb", surface: "#ffffff", nav: "#ffffff", ink: "#1f2937", accent: "#7c8cff", accent2: "#00b894", radius: "14px", icon: "interface", layout: "bento", best: "workspace、项目协作、个人管理", note: "20/24px solid-interface 或 rounded line，两级信息图标分明。", tags: ["Airtable", "Notion", "bento"] },
+      { id: "09", p: "P0", slug: "sunny-metrics-wellness", name: "阳光指标健康", bg: "#fffdf6", surface: "#ffffff", nav: "#ffffff", ink: "#233023", accent: "#b7ed44", accent2: "#7bdff2", radius: "18px", icon: "health", layout: "metrics", best: "健康、饮食、运动记录", note: "duotone health glyph，风险状态克制而清楚。", tags: ["wellness", "metrics", "bright"] },
+      { id: "10", p: "P0", slug: "capsule-camera-social", name: "胶囊相机社交", bg: "#0b0b0c", surface: "rgba(255,255,255,.14)", nav: "rgba(255,255,255,.14)", ink: "#ffffff", accent: "#ffcf4a", accent2: "#62d2ff", radius: "22px", icon: "camera", layout: "camera", best: "相机、图片日记、签到、UGC", note: "capture 按钮、滤镜、回放、隐私状态独立成系统。", tags: ["capture", "capsule", "UGC"] },
+      { id: "11", p: "P1", slug: "developer-dark-precision", name: "开发者暗色精密", bg: "#010102", surface: "#0f1011", nav: "#141516", ink: "#f7f8f8", accent: "#5e6ad2", accent2: "#2dd4bf", radius: "10px", icon: "precision", layout: "terminal", best: "devtool、AI coding、技术 dashboard", note: "1.75px sharp-rounded line，running/error/success 清楚。", tags: ["Linear", "Cursor", "Warp"] },
+      { id: "12", p: "P1", slug: "dark-cinematic-creator", name: "暗色电影创作", bg: "#050505", surface: "#17171d", nav: "#101014", ink: "#f7f3ea", accent: "#00ffa3", accent2: "#7a5cff", radius: "16px", icon: "media", layout: "media", best: "视频、音乐、AI 影像、创作者订阅", note: "filled media controls + line utility icons。", tags: ["Runway", "Spotify", "media"] },
+      { id: "13", p: "P1", slug: "trust-fintech-clean", name: "信任型金融清爽", bg: "#f7fbff", surface: "#ffffff", nav: "#ffffff", ink: "#101828", accent: "#0052ff", accent2: "#9fe870", radius: "14px", icon: "security", layout: "finance", best: "钱包、支付、订阅、保险", note: "交易、卡片、安全 icon 用 filled + outline 组合。", tags: ["Coinbase", "Wise", "trust"] },
+      { id: "14", p: "P1", slug: "calm-paper-workspace", name: "纸感安静工作台", bg: "#fbfaf7", surface: "#ffffff", nav: "#ffffff", ink: "#2c2a27", accent: "#8a7b68", accent2: "#d9cdbf", radius: "12px", icon: "line", layout: "paper", best: "笔记、阅读、日程、个人管理", note: "1.75-2px readable line，空状态可 minimal spot。", tags: ["Notion", "paper", "calm"] },
+      { id: "15", p: "P1", slug: "expressive-shape-system", name: "表达型形状系统", bg: "#fffbff", surface: "#ffffff", nav: "#ffffff", ink: "#1d1b20", accent: "#6750a4", accent2: "#ffb3d9", radius: "24px", icon: "material", layout: "shape", best: "多功能 app、跨平台、轻娱乐", note: "rounded symbols，active 状态用 shape container。", tags: ["expressive", "shape", "Material"] },
+      { id: "16", p: "P1", slug: "editorial-discovery-mobile", name: "编辑感发现流", bg: "#fffdf8", surface: "#ffffff", nav: "#ffffff", ink: "#111111", accent: "#b8ff4d", accent2: "#5b2cff", radius: "10px", icon: "editorial", layout: "editorial", best: "内容、知识、兴趣发现", note: "收藏、目录、筛选完整；图标克制，不玩具化。", tags: ["WIRED", "The Verge", "content"] },
+      { id: "17", p: "P1", slug: "premium-monochrome-lifestyle", name: "高级黑白生活方式", bg: "#000000", surface: "#101010", nav: "rgba(255,255,255,.10)", ink: "#ffffff", accent: "#ffffff", accent2: "#757575", radius: "12px", icon: "mono", layout: "premium", best: "高端消费、运动、硬件、会员", note: "minimal solid/line，状态反馈克制。", tags: ["Apple", "Nike", "premium"] },
+      { id: "18", p: "P1", slug: "warm-commerce-cafe", name: "温暖商业生活", bg: "#fff7ec", surface: "#ffffff", nav: "#ffffff", ink: "#33251f", accent: "#1e6b4f", accent2: "#ff6b5f", radius: "18px", icon: "commerce", layout: "commerce", best: "零售、会员、本地服务、订阅购买", note: "commerce filled-soft，会员徽章可贴纸化。", tags: ["Starbucks", "local", "rewards"] },
+      { id: "19", p: "P1", slug: "data-rich-progress", name: "数据进展型", bg: "#f8fbff", surface: "#ffffff", nav: "#ffffff", ink: "#212529", accent: "#4263eb", accent2: "#12b886", radius: "12px", icon: "data", layout: "data", best: "健康进度、学习报告、运营指标", note: "data-glyph + line，legend、状态、风险 icon 统一。", tags: ["charts", "progress", "analytics"] },
+      { id: "20", p: "P1", slug: "handmade-collage-social", name: "手作拼贴社交", bg: "#fffaf0", surface: "#ffffff", nav: "#ffffff", ink: "#2f2f2f", accent: "#ff7ab6", accent2: "#8dd7ff", radius: "18px", icon: "sticker", layout: "collage", best: "年轻社区、兴趣 pods、UGC", note: "sticker glyph + rounded line，装饰和功能 icon 分层。", tags: ["collage", "UGC", "paper"] },
+      { id: "21", p: "P2", slug: "neo-brutalist-youth", name: "年轻新粗野", bg: "#fff200", surface: "#ffffff", nav: "#000000", ink: "#000000", accent: "#ff3b30", accent2: "#00d1ff", radius: "6px", icon: "brutal", layout: "brutal", best: "潮流活动、创作者 campaign", note: "bold filled glyph，适合大尺寸，不适合密集表单。", tags: ["brutalist", "campaign", "loud"] },
+      { id: "22", p: "P2", slug: "retro-pixel-play", name: "复古像素玩趣", bg: "#101820", surface: "#1b2733", nav: "#1b2733", ink: "#ffffff", accent: "#ffbe0b", accent2: "#3a86ff", radius: "2px", icon: "pixel", layout: "pixel", best: "游戏化、收藏、任务、社群活动", note: "pixel-inspired filled，保持 24px 可读。", tags: ["retro", "game", "pixel"] },
+      { id: "23", p: "P2", slug: "cosmic-ai-futurist", name: "宇宙 AI 未来感", bg: "#030712", surface: "#111827", nav: "rgba(255,255,255,.10)", ink: "#f8fafc", accent: "#22d3ee", accent2: "#a78bfa", radius: "18px", icon: "orbit", layout: "cosmic", best: "AI lab、探索、科学、实验性创作", note: "geometric line，orbit/spark 可抽象，功能 icon 要 literal。", tags: ["AI", "cosmic", "lab"] },
+      { id: "24", p: "P2", slug: "calm-clinical-human", name: "人性化医疗信任", bg: "#f8fcff", surface: "#ffffff", nav: "#ffffff", ink: "#1f2937", accent: "#38bdf8", accent2: "#52c41a", radius: "14px", icon: "clinical", layout: "clinical", best: "医疗、证书、健康安全、合规记录", note: "symbolic-health，alert/verified/locked 状态完整。", tags: ["clinical", "trust", "human"] },
+      { id: "25", p: "P2", slug: "bright-safety-utility", name: "明亮安全工具", bg: "#f7fbff", surface: "#ffffff", nav: "#ffffff", ink: "#152238", accent: "#2563eb", accent2: "#10b981", radius: "16px", icon: "security", layout: "safety", best: "账号安全、身份验证、权限、社区安全", note: "shield/lock/check 线面混合，verified/warning/blocked 清楚。", tags: ["safety", "utility", "clear"] },
+      { id: "26", p: "P2", slug: "festival-gradient-energy", name: "节日渐变能量", bg: "#fff8fe", surface: "#ffffff", nav: "#ffffff", ink: "#111111", accent: "#ff7ab6", accent2: "#7c5cff", radius: "20px", icon: "sparkFilled", layout: "gradient", best: "活动、发布、会员增长、限时玩法", note: "filled-soft + sparkle/badge glyph，适合 campaign 皮肤。", tags: ["gradient", "launch", "campaign"] }
+    ];
+
+    function iconSvg(mode, index, active = false) {
+      const stroke = mode === "precision" ? 1.6 : mode === "boldLine" || mode === "brutal" ? 2.8 : 2.1;
+      const common = `fill="none" stroke="currentColor" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round"`;
+      const filled = mode === "filled" || mode === "commerce" || mode === "media" || mode === "sparkFilled" || mode === "brutal";
+      if (mode === "pixel") {
+        const blocks = [
+          [[7, 6], [11, 6], [15, 6], [7, 10], [15, 10], [7, 14], [11, 14], [15, 14]],
+          [[6, 8], [10, 8], [14, 8], [18, 8], [8, 12], [12, 12], [16, 12], [10, 16], [14, 16]],
+          [[10, 6], [14, 6], [8, 10], [16, 10], [8, 14], [12, 14], [16, 14], [12, 18]],
+          [[8, 8], [16, 8], [8, 12], [12, 12], [16, 12], [8, 16], [16, 16]]
+        ][index];
+        return `<svg viewBox="0 0 24 24" aria-hidden="true">${blocks.map(([x,y]) => `<rect x="${x}" y="${y}" width="3" height="3" fill="currentColor"/>`).join("")}</svg>`;
+      }
+      if (mode === "orbit") {
+        return [
+          `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.6" fill="currentColor"/><ellipse cx="12" cy="12" rx="8" ry="3.7" ${common}/><ellipse cx="12" cy="12" rx="8" ry="3.7" ${common} transform="rotate(60 12 12)"/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3z" fill="currentColor"/><path d="M18 16l.8 2.2L21 19l-2.2.8L18 22l-.8-2.2L15 19l2.2-.8L18 16z" fill="currentColor" opacity=".55"/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M6 17c2-5 5-8 12-10-2 5-5 8-12 10z" ${common}/><path d="M8 16l-3 3M16 8l3-3" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" ${common}/><path d="M7 12h10M12 7v10" ${common}/></svg>`
+        ][index];
+      }
+      if (mode === "duotone" || mode === "health" || mode === "clinical") {
+        const bg = `<circle cx="12" cy="12" r="10" fill="currentColor" opacity=".14"/>`;
+        return [
+          `<svg viewBox="0 0 24 24">${bg}<path d="M12 7v10M7 12h10" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24">${bg}<path d="M8 12.5l2.4 2.4L16.5 8.8" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24">${bg}<path d="M7.5 12h2.3l1.5-3.5 2.4 7 1.4-3.5h1.9" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24">${bg}<path d="M12 5l6 3v4c0 3.7-2.4 6.3-6 7-3.6-.7-6-3.3-6-7V8l6-3z" ${common}/></svg>`
+        ][index];
+      }
+      if (mode === "spark" || mode === "sparkFilled") {
+        return [
+          `<svg viewBox="0 0 24 24"><path d="M12 3l1.7 5.2L19 10l-5.3 1.8L12 17l-1.7-5.2L5 10l5.3-1.8L12 3z" ${filled ? 'fill="currentColor"' : common}/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M7 8h10M7 13h6M7 18h8" ${common}/><circle cx="18" cy="17" r="2" fill="currentColor"/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M6 12c0-3.3 2.7-6 6-6s6 2.7 6 6-2.7 6-6 6H8l-2 2v-8z" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M8 12l3 3 6-7" ${common}/><path d="M5 6h4M15 18h4" ${common} opacity=".55"/></svg>`
+        ][index];
+      }
+      if (mode === "security") {
+        return [
+          `<svg viewBox="0 0 24 24"><path d="M12 4l6 3v4.5c0 3.5-2.4 6.2-6 7.5-3.6-1.3-6-4-6-7.5V7l6-3z" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24"><rect x="6.5" y="10" width="11" height="9" rx="2.2" ${common}/><path d="M9 10V8a3 3 0 016 0v2" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M8 12.4l2.5 2.5L16.5 9" ${common}/><circle cx="12" cy="12" r="9" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M12 7v6" ${common}/><circle cx="12" cy="17" r=".8" fill="currentColor"/><path d="M12 3l9 16H3L12 3z" ${common}/></svg>`
+        ][index];
+      }
+      if (filled) {
+        return [
+          `<svg viewBox="0 0 24 24"><path d="M5 10.5L12 5l7 5.5V19a1 1 0 01-1 1h-4v-5h-4v5H6a1 1 0 01-1-1v-8.5z" fill="currentColor"/></svg>`,
+          `<svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z" fill="currentColor"/></svg>`,
+          `<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="currentColor"/><path d="M16 16l4 4" ${common}/></svg>`,
+          `<svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="4" fill="currentColor"/><circle cx="12" cy="12" r="3" fill="white" opacity=".82"/></svg>`
+        ][index];
+      }
+      return [
+        `<svg viewBox="0 0 24 24"><path d="M4.8 10.5L12 4.8l7.2 5.7V19a1.2 1.2 0 01-1.2 1.2h-4.2v-5.6H10.2v5.6H6a1.2 1.2 0 01-1.2-1.2v-8.5z" ${common}/></svg>`,
+        `<svg viewBox="0 0 24 24"><path d="M12 20.5s-6.8-4.4-6.8-9.5A3.9 3.9 0 0112 8.4a3.9 3.9 0 016.8 2.6c0 5.1-6.8 9.5-6.8 9.5z" ${common}/></svg>`,
+        `<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.2" ${common}/><path d="M15.5 15.5L20 20" ${common}/></svg>`,
+        `<svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="4" ${common}/><path d="M9 12h6M12 9v6" ${common}/></svg>`
+      ][index];
+    }
+
+    function miniContent(pack) {
+      const lineCard = `<div class="mini-card split"><div class="thumb"></div><div class="lines"><div class="line"></div><div class="line short"></div></div></div>`;
+      const metric = `<div class="metric-row"><div class="metric"></div><div class="metric"></div><div class="metric"></div></div>`;
+      const chips = `<div class="mini-chip-row"><div class="mini-chip"></div><div class="mini-chip"></div><div class="mini-chip"></div></div>`;
+      const title = `<div class="mini-title">${pack.name.replace(" ", "<br>")}</div><div class="mini-sub"></div>`;
+      const map = {
+        photo: `${title}<div class="photo-tiles"><div></div><div></div><div></div><div></div></div>`,
+        social: `${title}<div class="avatar-row"><div class="avatar"></div><div class="avatar"></div><div class="avatar"></div><div class="avatar"></div></div>${chips}${lineCard}`,
+        streak: `${title}<div class="hero-panel"></div>${metric}`,
+        chat: `${title}${chips}<div class="mini-card split"><div class="thumb"></div><div class="lines"><div class="line"></div><div class="line short"></div><div class="line"></div></div></div>`,
+        command: `${title}<div class="mini-card split"><div class="thumb"></div><div class="lines"><div class="line"></div><div class="line"></div><div class="line short"></div></div></div>${chips}`,
+        bento: `${title}${metric}<div class="mini-card"></div>${lineCard}`,
+        metrics: `${title}${metric}<div class="hero-panel"></div>`,
+        camera: `<div class="hero-panel" style="min-height:150px"></div>${chips}`,
+        terminal: `${title}<div class="mini-card"><div class="lines" style="padding:12px"><div class="line"></div><div class="line"></div><div class="line short"></div></div></div>${chips}`,
+        media: `<div class="hero-panel"></div>${title}<div class="mini-card" style="min-height:24px;border-radius:999px"></div>`,
+        finance: `${title}<div class="mini-card"></div>${metric}`,
+        paper: `${title}${lineCard}${lineCard}`,
+        shape: `${title}${chips}<div class="hero-panel"></div>`,
+        editorial: `${title}${lineCard}<div class="mini-card"></div>`,
+        premium: `<div class="hero-panel"></div>${title}${chips}`,
+        commerce: `${title}<div class="photo-tiles"><div></div><div></div></div>${metric}`,
+        data: `${title}${metric}<div class="mini-card"></div>`,
+        collage: `${title}<div class="photo-tiles"><div></div><div></div><div></div><div></div></div>`,
+        brutal: `${title}${chips}<div class="mini-card" style="border:2px solid currentColor;box-shadow:5px 5px 0 currentColor"></div>`,
+        pixel: `${title}${metric}<div class="mini-card" style="box-shadow:none"></div>`,
+        cosmic: `${title}<div class="hero-panel"></div>${chips}`,
+        clinical: `${title}${metric}${lineCard}`,
+        safety: `${title}<div class="mini-card split"><div class="thumb"></div><div class="lines"><div class="line"></div><div class="line short"></div></div></div>${metric}`,
+        gradient: `${title}<div class="hero-panel"></div>${chips}`,
+        glass: `${title}<div class="hero-panel"></div>${chips}`,
+        colorblock: `${title}${chips}<div class="mini-card split"><div class="thumb"></div><div class="lines"><div class="line"></div><div class="line short"></div></div></div>`
+      };
+      return map[pack.layout] || `${title}${lineCard}${metric}`;
+    }
+
+    const iconGrammar = {
+      line: "24px grid, 2px rounded stroke, tab/icon button/empty state 同族；active 用轻填充底。",
+      boldLine: "2.6-2.8px 圆头线，工具 icon 更粗，主操作可转 filled；避免 thin outline。",
+      filled: "filled-soft tab + sticker action，active 以色块底和实心图标区分。",
+      duotone: "duotone rounded，底层浅色 blob + 前景线性符号，必须有 locked/done/current。",
+      spark: "rounded line + sparkle glyph，AI 状态用点阵/呼吸点，避免神秘赛博图标。",
+      precision: "1.6-1.8px 精密线性，状态图标需区分 running/error/success/locked。",
+      interface: "20/24px solid-interface 或 rounded line，信息图标和操作图标分层。",
+      health: "duotone health glyph，指标、饮食、训练、风险状态用同一光学尺寸。",
+      camera: "capture / flash / privacy / replay 独立成套，主拍摄按钮高识别。",
+      media: "filled media controls + line utilities，播放、剪辑、导出、波形必须清楚。",
+      security: "shield/lock/check 线面混合，verified/warning/blocked 四态清楚。",
+      material: "rounded symbols + shape container，active 状态通过形状容器而非只换颜色。",
+      editorial: "克制线性，收藏、目录、分享、筛选完整；避免玩具感和贴纸化。",
+      mono: "minimal solid/line，黑白反差下保持 24px 可读，状态反馈克制。",
+      commerce: "filled-soft commerce icons，会员、积分、优惠、订单形成完整语义组。",
+      data: "data-glyph + line，legend、趋势、风险、目标线 icon 使用同一粗细。",
+      sticker: "sticker glyph + rounded line，装饰 icon 和功能 icon 必须分层。",
+      brutal: "bold filled glyph，2.5px 以上，适合 campaign 大尺寸，不适合密集表单。",
+      pixel: "pixel-inspired filled，仍保持 24px 可读；避免低保真影响功能识别。",
+      orbit: "geometric line + orbit/spark，抽象 AI 状态可用，核心功能必须 literal。",
+      clinical: "symbolic-health rounded line，alert/verified/locked/medical record 状态完整。",
+      sparkFilled: "filled-soft + sparkle/badge glyph，活动状态更活泼但需保留功能识别。"
+    };
+
+    const layoutGrammar = {
+      glass: {
+        components: "浮动胶囊 nav、半透明搜索/行动条、轻分组 card、44px+ touch target。",
+        layout: "内容为主层，控制为悬浮功能层；16-24px 边距，20px+ section rhythm。",
+        assets: "柔和光斑、磨砂面、浅蓝/白雾面，不使用真实商标或 OS 专有资产。",
+        motion: "轻微 scale + blur settle，150-220ms，不能牺牲可读性。",
+        avoid: "低对比玻璃、大面积 blur、浮层遮挡正文。"
+      },
+      colorblock: {
+        components: "色块 section、黑白工具栏、模板卡、胶囊 filter、显眼 primary action。",
+        layout: "创作内容占主导，彩色块做节奏点；避免每个模块同等抢眼。",
+        assets: "抽象几何贴片、模板缩略图、轻 3D/贴纸可用但不喧宾夺主。",
+        motion: "色块滑入和工具按钮轻弹，表达创作活力。",
+        avoid: "糖果色过量、色块压过内容、组件像儿童产品。"
+      },
+      photo: {
+        components: "图片卡、收藏按钮、筛选 chips、位置/评分行、轻量详情 sheet。",
+        layout: "图片优先，文字只做二级说明；卡间距 8-12px，图片半径 16px。",
+        assets: "真实生活照片、自然光、不过度滤镜；第三方图只做参考不入库。",
+        motion: "图片轻 scale、sheet 上滑、收藏反馈短促。",
+        avoid: "黑重遮罩、库存感照片、标签盖住主图。"
+      },
+      social: {
+        components: "头像堆叠、状态点、reaction chips、轻 feed card、浮动创建入口。",
+        layout: "状态和人优先；信息流留白大于传统社交 feed。",
+        assets: "贴纸、状态 badge、表情化但受控的反应图形。",
+        motion: "reaction pop、状态点呼吸、卡片轻入场。",
+        avoid: "企业灰社交、密集 feed、仿 Discord 暗色过重。"
+      },
+      streak: {
+        components: "进度路径、streak badge、任务卡、locked card、鼓励型 empty state。",
+        layout: "今日目标在首屏，成就和课程路径作为第二层。",
+        assets: "友好 spot illustration、成就徽章、轻 mascot 可选。",
+        motion: "完成态 check、streak 增长、徽章轻弹。",
+        avoid: "幼儿化、奖章过多、学习内容被游戏化吞掉。"
+      },
+      chat: {
+        components: "宽松 chat bubble、建议 chips、AI 状态点、上下文卡、轻输入框。",
+        layout: "对话和建议分层，主输入不压迫内容；留白更像 coach。",
+        assets: "温和 sparkle、抽象头像、柔和状态插图。",
+        motion: "AI typing / breathing dot，建议卡轻推入。",
+        avoid: "机器人拟人过强、黑紫赛博、AI 光效泛滥。"
+      },
+      command: {
+        components: "command input、任务结果卡、agent 状态栏、工具列表、权限 chip。",
+        layout: "搜索/指令为中心，结果按任务分组，暗色和浅色均需高对比。",
+        assets: "半透明面板、状态 glyph、连接线/节点可少量使用。",
+        motion: "命令执行进度、状态点、结果 reveal。",
+        avoid: "玻璃泛滥、霓虹过量、技术感掩盖任务路径。"
+      },
+      bento: {
+        components: "bento 卡、KPI tile、任务列表、轻 chart、快捷 action。",
+        layout: "模块化但主次明确；卡间距 12-16px，不做卡片套卡片。",
+        assets: "小图标、mini chart、产品内截图缩略，不用营销插图撑场。",
+        motion: "卡片 hover/press 和数据刷新微动。",
+        avoid: "首页像 landing page、所有模块同权重。"
+      },
+      metrics: {
+        components: "圆环进度、今日行动、趋势小图、饮食/运动状态卡。",
+        layout: "今日结果 + 下一步行动，数字不能堆成后台。",
+        assets: "食物/运动轻图标、温暖图表、少量阳光色块。",
+        motion: "进度环增长、指标更新、完成反馈。",
+        avoid: "绿色单色化、临床感过强、指标压迫用户。"
+      },
+      camera: {
+        components: "全屏 preview、capture button、滤镜 capsule、privacy badge、回看 tray。",
+        layout: "画面是主层，控件悬浮且不遮挡主体；底部行动区必须稳定。",
+        assets: "图片/视频缩略、实时状态贴纸、拍摄反馈。",
+        motion: "capture flash、回看滑入、隐私状态切换。",
+        avoid: "拍摄按钮小、控件堆满画面、复制具体相机 app。"
+      },
+      terminal: {
+        components: "命令块、日志卡、状态 pill、代码片、深色表格。",
+        layout: "密度可高但必须留 rhythm；mono 只用于元数据/代码。",
+        assets: "产品截图、终端块、状态 dot，不做装饰霓虹。",
+        motion: "运行状态、日志 append、成功/失败状态切换。",
+        avoid: "普通用户产品过暗过冷、信息过密。"
+      },
+      media: {
+        components: "media card、timeline/waveform、导出 CTA、播放控制、订阅 paywall。",
+        layout: "媒体缩略图为主，工具栏简洁，CTA 不打断创作。",
+        assets: "高质量影像缩略、波形、胶片/帧隐喻。",
+        motion: "timeline scrub、播放状态、导出进度。",
+        avoid: "夜店感、低对比灰字、霓虹盖住画面。"
+      },
+      finance: {
+        components: "余额卡、交易列表、安全提示、费用说明、确认 sheet。",
+        layout: "数字层级清楚，风险/费用不隐藏；主操作直达。",
+        assets: "卡片/安全/交易图标，少用抽象渐变。",
+        motion: "确认成功、金额变化、风险提示 reveal。",
+        avoid: "黑金炫酷、隐藏费用、过度渐变卡。"
+      },
+      paper: {
+        components: "列表、note card、日程行、阅读卡、轻分割线。",
+        layout: "文本优先，暖白纸感，列表节奏稳定。",
+        assets: "minimal spot illustration、纸感纹理极少量。",
+        motion: "折叠展开、列表 reorder、轻 focus。",
+        avoid: "beige 单调、低对比、像静态文档。"
+      },
+      shape: {
+        components: "可变圆角卡、shape container tab、expressive CTA、segmented control。",
+        layout: "形状承担状态和层级，不能每个元素都变形。",
+        assets: "几何软形状、Material-like 图形，不硬套 iOS 原生页面。",
+        motion: "container morph、active shape shift、轻弹性。",
+        avoid: "形状太多、平台规则混乱、可访问性不足。"
+      },
+      editorial: {
+        components: "大标题、图文卡、目录/专题 chips、收藏分享、长文 detail。",
+        layout: "移动端保持阅读节奏，标题不能挤压操作区。",
+        assets: "真实图、editorial crop、少量强 accent。",
+        motion: "专题卡 reveal、阅读进度、收藏反馈。",
+        avoid: "文字过密、杂志式布局生搬到手机。"
+      },
+      premium: {
+        components: "大图 hero、极简 nav、会员卡、规格/权益列表、黑白 CTA。",
+        layout: "摄影/产品图承担情绪，文字和按钮极克制。",
+        assets: "高质感产品/运动/硬件图，少色彩，强留白。",
+        motion: "缓慢 image reveal、轻视差、克制按压。",
+        avoid: "年轻社交用它会冷、贵、距离感强。"
+      },
+      commerce: {
+        components: "商品卡、会员进度、优惠 badge、订单状态、店铺/本地服务入口。",
+        layout: "购买路径清晰，奖励和商品照片共同驱动。",
+        assets: "真实商品/食物照片、会员贴纸、优惠图形。",
+        motion: "积分增长、加入购物车、奖励解锁。",
+        avoid: "咖啡品牌照搬、棕橙单色化、折扣信息混乱。"
+      },
+      data: {
+        components: "metric card、趋势图、目标线、legend、对比表。",
+        layout: "先结论再图表，图表数量克制；手机上只放关键指标。",
+        assets: "图表符号、状态 badge、风险 marker。",
+        motion: "数据刷新、趋势线 draw、筛选切换。",
+        avoid: "PPT 图表直接塞手机、颜色过多。"
+      },
+      collage: {
+        components: "拼贴图片、兴趣标签、贴纸 badge、UGC 卡、轻评论入口。",
+        layout: "拼贴作为情绪层，主流程仍由清晰 app 组件承托。",
+        assets: "纸片、贴纸、手作边框、真实照片，不复制具体插图。",
+        motion: "贴纸轻弹、拼贴卡拖拽、reaction pop。",
+        avoid: "手账过度、阅读负担、模板感太重。"
+      },
+      brutal: {
+        components: "粗边框 CTA、硬阴影卡、强标题、活动 ticket。",
+        layout: "高对比强节奏，只适合短流程或 campaign。",
+        assets: "粗 glyph、硬色块、海报化编号。",
+        motion: "快速撞击感 transition，按钮 hard press。",
+        avoid: "长期主产品、医疗金融、密集表单。"
+      },
+      pixel: {
+        components: "任务卡、收藏格、像素 badge、等级/奖励状态。",
+        layout: "保留现代 app 间距，只在资产层使用复古感。",
+        assets: "像素徽章、网格、收藏物图形。",
+        motion: "step frame、解锁闪烁、奖励跳动。",
+        avoid: "全界面低保真、主流程像小游戏。"
+      },
+      cosmic: {
+        components: "探索卡、AI 状态、任务轨道、深色信息面板。",
+        layout: "深色宽松，主信息不被星图/轨道抢走。",
+        assets: "星图、轨道、抽象 AI 光点，严格控制密度。",
+        motion: "轨道缓动、状态呼吸、星点轻漂移。",
+        avoid: "泛科幻、阅读低对比、普通消费 app 距离感。"
+      },
+      clinical: {
+        components: "证书卡、健康记录、风险提示、医生/课程信息、确认流程。",
+        layout: "信任信息前置，蓝绿浅底，人性化但不软弱。",
+        assets: "健康符号、认证 badge、温和插图。",
+        motion: "验证通过、风险提示展开、步骤完成。",
+        avoid: "医院后台感、灰蓝沉闷、恐吓式警告。"
+      },
+      safety: {
+        components: "权限说明、身份验证、步骤卡、安全状态、帮助入口。",
+        layout: "步骤清晰，说明短，完成率优先。",
+        assets: "shield/lock/check、清晰状态图，不做黑客风。",
+        motion: "验证进度、状态切换、错误修复引导。",
+        avoid: "恐惧营销、权限说明挤满屏幕。"
+      },
+      gradient: {
+        components: "活动 hero、限时 badge、强 CTA、短内容卡、奖励条。",
+        layout: "渐变做 campaign 情绪，主流程仍用干净组件承托。",
+        assets: "sparkle、badge、渐变贴片、短期活动图形。",
+        motion: "亮色 sweep、badge pop、CTA 轻脉冲。",
+        avoid: "长期全 app 使用、渐变压字、紫蓝单调化。"
+      }
+    };
+
+    function deepPanel(pack) {
+      const grammar = layoutGrammar[pack.layout] || layoutGrammar.bento;
+      const rows = [
+        ["组件语法", grammar.components],
+        ["布局规则", grammar.layout],
+        ["Icon 系统", iconGrammar[pack.icon] || pack.note],
+        ["资产语言", grammar.assets],
+        ["动效气质", grammar.motion],
+        ["明确禁用", grammar.avoid]
+      ];
+      return `
+        <div class="deep-panel">
+          ${rows.map(([label, value]) => `<div class="deep-item"><b>${label}</b><span>${value}</span></div>`).join("")}
+        </div>
+      `;
+    }
+
+    function assetStrip(pack) {
+      const assetRadius = pack.icon === "pixel" ? "3px" : pack.icon === "brutal" ? "6px" : pack.layout === "premium" ? "10px" : "14px";
+      const assetBorder = pack.icon === "brutal" ? "2px solid currentColor" : "1px solid rgba(20,20,20,.08)";
+      const assetShadow = pack.icon === "brutal" ? "4px 4px 0 currentColor" : pack.layout === "glass" || pack.layout === "command" ? "0 10px 22px rgba(80,130,220,.18)" : "0 8px 18px rgba(0,0,0,.05)";
+      return `<div class="asset-strip" style="--asset-radius:${assetRadius};--asset-border:${assetBorder};--asset-shadow:${assetShadow};--asset-bg:linear-gradient(135deg, var(--accent), var(--accent2));"><div class="asset-token"></div><div class="asset-token"></div><div class="asset-token"></div><div class="asset-token"></div></div>`;
+    }
+
+    function card(pack) {
+      const priorityClass = pack.p === "P0" ? "" : pack.p.toLowerCase();
+      const swatches = [pack.bg, pack.surface, pack.accent, pack.accent2, pack.ink].map(color => `<span style="background:${color}"></span>`).join("");
+      const iconBg = pack.icon === "sticker" || pack.icon === "brutal" ? `color-mix(in srgb, ${pack.accent} 22%, white)` : pack.icon === "precision" || pack.bg === "#000000" || pack.bg === "#010102" || pack.bg === "#050505" || pack.bg === "#030712" || pack.bg === "#0d1224" ? "rgba(255,255,255,.08)" : "#ffffff";
+      const iconBorder = pack.icon === "brutal" ? "2px solid currentColor" : "1px solid rgba(20,20,20,.08)";
+      const iconShadow = pack.icon === "brutal" ? "4px 4px 0 currentColor" : "0 8px 18px rgba(0,0,0,.05)";
+      return `
+        <article class="card" style="--bg:${pack.bg};--surface:${pack.surface};--nav:${pack.nav};--ink-local:${pack.ink};--accent:${pack.accent};--accent2:${pack.accent2};--radius:${pack.radius};--icon-bg:${iconBg};--icon-color:${pack.accent};--icon-border:${iconBorder};--icon-shadow:${iconShadow};--icon-radius:${pack.icon === "pixel" ? "4px" : pack.icon === "brutal" ? "6px" : "16px"}">
+          <div class="topline"><span class="id">${pack.id}</span><span class="priority ${priorityClass}">${pack.p}</span></div>
+          <h2 class="title">${pack.name}<span class="slug">${pack.slug}</span></h2>
+          <div class="swatches">${swatches}</div>
+          <div class="stage">
+            <div class="phone">
+              <div class="screen">
+                <div class="status"><span>9:41</span><div class="status-dots"><span></span><span></span><span></span></div></div>
+                <div class="mini-content">${miniContent(pack)}</div>
+                <div class="bottom-nav">${[0,1,2,3].map(i => iconSvg(pack.icon, i, i === 0).replace("<svg ", `<svg class="${i === 0 ? "active" : ""}" `)).join("")}</div>
+              </div>
+            </div>
+            <div class="icon-specimen">
+              ${[0,1,2,3].map(i => `<div class="icon-tile">${iconSvg(pack.icon, i, i === 0)}</div>`).join("")}
+            </div>
+          </div>
+          ${assetStrip(pack)}
+          ${deepPanel(pack)}
+          <div class="info">
+            <div><b>适用:</b> ${pack.best}</div>
+            <div><b>Icon 提炼:</b> ${pack.note}</div>
+          </div>
+          <div class="chips">${pack.tags.map(tag => `<span class="chip">${tag}</span>`).join("")}</div>
+        </article>
+      `;
+    }
+
+    document.getElementById("grid").innerHTML = packs.map(card).join("");
+  </script>
+</body>
+</html>

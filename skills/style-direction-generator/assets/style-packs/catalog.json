@@ -1,0 +1,768 @@
+{
+  "version": "0.1.0",
+  "purpose": "Reusable style packs distilled from multiple reference images or curated visual directions.",
+  "visual_preview": "previews/style-pack-visual-preview.html",
+  "copyright_note": "Style packs store visual rules, source paths or links, and observations. Do not copy third-party images or proprietary UI assets by default.",
+  "packs": [
+    {
+      "slug": "pastel-ai-learning",
+      "title": "Pastel AI Learning",
+      "version": "0.1.0",
+      "source_type": "user-provided-reference-image",
+      "visual_tags": [
+        "pastel-mobile-ui",
+        "soft-3d-asset",
+        "learning-progress",
+        "rounded-cards",
+        "light-ai-tech"
+      ],
+      "best_for": [
+        "consumer learning",
+        "onboarding",
+        "course progress",
+        "AI coaching"
+      ],
+      "pack": "packs/pastel-ai-learning.md"
+    },
+    {
+      "slug": "fresh-lime-wellness",
+      "title": "Fresh Lime Wellness",
+      "version": "0.1.0",
+      "source_type": "user-provided-ui-batch",
+      "visual_tags": [
+        "lime-accent",
+        "health-dashboard",
+        "nutrition-tracker",
+        "soft-light-ui",
+        "progress-cards"
+      ],
+      "best_for": [
+        "nutrition",
+        "fitness",
+        "wellness",
+        "habit coaching",
+        "daily progress"
+      ],
+      "pack": "packs/fresh-lime-wellness.md"
+    },
+    {
+      "slug": "soft-mascot-coach",
+      "title": "Soft Mascot Coach",
+      "version": "0.1.0",
+      "source_type": "user-provided-ui-batch",
+      "visual_tags": [
+        "soft-3d-mascot",
+        "friendly-coach",
+        "pastel-cards",
+        "gamified-progress",
+        "consumer-onboarding"
+      ],
+      "best_for": [
+        "onboarding",
+        "beginner coaching",
+        "habit formation",
+        "education",
+        "lightweight AI companion"
+      ],
+      "pack": "packs/soft-mascot-coach.md"
+    },
+    {
+      "slug": "neo-pop-utility",
+      "title": "Neo Pop Utility",
+      "version": "0.1.0",
+      "source_type": "user-provided-ui-batch",
+      "visual_tags": [
+        "gen-z-ui",
+        "lime-coral-accent",
+        "bold-cards",
+        "collage-media",
+        "playful-commerce"
+      ],
+      "best_for": [
+        "social utility",
+        "marketplace",
+        "community",
+        "consumer discovery",
+        "pet or lifestyle apps"
+      ],
+      "pack": "packs/neo-pop-utility.md"
+    },
+    {
+      "slug": "dark-neon-entertainment",
+      "title": "Dark Neon Entertainment",
+      "version": "0.1.0",
+      "source_type": "user-provided-ui-batch",
+      "visual_tags": [
+        "dark-mobile-ui",
+        "neon-accent",
+        "music-social",
+        "premium-paywall",
+        "immersive-media"
+      ],
+      "best_for": [
+        "music",
+        "creator tools",
+        "AI assistant",
+        "social",
+        "premium subscription"
+      ],
+      "pack": "packs/dark-neon-entertainment.md"
+    },
+    {
+      "slug": "floating-capsule-navigation",
+      "title": "Floating Capsule Navigation",
+      "version": "0.1.0",
+      "source_type": "user-provided-ui-batch",
+      "visual_tags": [
+        "bottom-navigation",
+        "floating-pill",
+        "center-action",
+        "glass-surface",
+        "icon-tabs"
+      ],
+      "best_for": [
+        "mobile navigation",
+        "creation flows",
+        "commerce",
+        "social",
+        "habit apps"
+      ],
+      "pack": "packs/floating-capsule-navigation.md"
+    },
+    {
+      "slug": "calm-pastel-selfcare",
+      "title": "Calm Pastel Selfcare",
+      "version": "0.1.0",
+      "source_type": "web-scouted-ui-inspiration",
+      "visual_tags": [
+        "pastel-selfcare",
+        "beauty-wellness",
+        "soft-gradient",
+        "mood-tracker",
+        "gentle-onboarding"
+      ],
+      "best_for": [
+        "mental wellness",
+        "beauty",
+        "self-care",
+        "mood tracking",
+        "gentle onboarding"
+      ],
+      "pack": "packs/calm-pastel-selfcare.md"
+    },
+    {
+      "slug": "structured-edtech-mobile",
+      "title": "Structured EdTech Mobile",
+      "version": "0.1.0",
+      "source_type": "web-scouted-ui-inspiration",
+      "visual_tags": [
+        "learning-app",
+        "course-dashboard",
+        "schedule-cards",
+        "clean-progress",
+        "student-mobile"
+      ],
+      "best_for": [
+        "education",
+        "exam prep",
+        "course app",
+        "study plan",
+        "learning dashboard"
+      ],
+      "pack": "packs/structured-edtech-mobile.md"
+    },
+    {
+      "slug": "dark-performance-training",
+      "title": "Dark Performance Training",
+      "version": "0.1.0",
+      "source_type": "web-scouted-ui-inspiration",
+      "visual_tags": [
+        "dark-fitness",
+        "performance-dashboard",
+        "training-plan",
+        "neon-metric",
+        "premium-health"
+      ],
+      "best_for": [
+        "fitness",
+        "sports",
+        "performance coaching",
+        "premium health",
+        "training analytics"
+      ],
+      "pack": "packs/dark-performance-training.md"
+    },
+    {
+      "slug": "tactile-human-warmth",
+      "title": "Tactile Human Warmth",
+      "version": "0.1.0",
+      "source_type": "trend-synthesis-and-user-preference",
+      "visual_tags": [
+        "tactile-ui",
+        "human-warmth",
+        "paper-grain",
+        "sticker-chips",
+        "doodle-accents",
+        "warm-mobile-ui"
+      ],
+      "best_for": [
+        "social",
+        "lifestyle",
+        "learning",
+        "wellness",
+        "creative tools",
+        "young consumer apps"
+      ],
+      "pack": "packs/tactile-human-warmth.md"
+    },
+    {
+      "slug": "airy-liquid-ios",
+      "title": "Airy Liquid iOS",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "liquid-glass",
+        "ios-spacious",
+        "floating-controls",
+        "consumer-mobile",
+        "soft-surface",
+        "priority-p0"
+      ],
+      "best_for": [
+        "consumer lifestyle",
+        "light utility",
+        "wellness home",
+        "learning home"
+      ],
+      "pack": "packs/airy-liquid-ios.md"
+    },
+    {
+      "slug": "bright-colorblock-creator",
+      "title": "Bright Colorblock Creator",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "creator-tool",
+        "color-block",
+        "bright-ui",
+        "template-market",
+        "joyful-professional",
+        "priority-p0"
+      ],
+      "best_for": [
+        "AI creation",
+        "template editors",
+        "creator communities",
+        "design tools"
+      ],
+      "pack": "packs/bright-colorblock-creator.md"
+    },
+    {
+      "slug": "photo-led-lifestyle",
+      "title": "Photo-Led Lifestyle",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "photo-first",
+        "lifestyle",
+        "marketplace",
+        "discovery",
+        "warm-consumer",
+        "priority-p0"
+      ],
+      "best_for": [
+        "travel",
+        "local discovery",
+        "community collections",
+        "marketplace browsing"
+      ],
+      "pack": "packs/photo-led-lifestyle.md"
+    },
+    {
+      "slug": "social-spark-genz",
+      "title": "Social Spark Gen Z",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "gen-z-social",
+        "status-first",
+        "reaction-chips",
+        "bright-social",
+        "community",
+        "priority-p0"
+      ],
+      "best_for": [
+        "interest pods",
+        "friend updates",
+        "casual community",
+        "real-time reactions"
+      ],
+      "pack": "packs/social-spark-genz.md"
+    },
+    {
+      "slug": "friendly-learning-streak",
+      "title": "Friendly Learning Streak",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "learning",
+        "streak",
+        "gamified-progress",
+        "friendly-coach",
+        "achievement",
+        "priority-p0"
+      ],
+      "best_for": [
+        "learning",
+        "exam prep",
+        "habit practice",
+        "guided training"
+      ],
+      "pack": "packs/friendly-learning-streak.md"
+    },
+    {
+      "slug": "soft-ai-companion",
+      "title": "Soft AI Companion",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "ai-companion",
+        "warm-ai",
+        "coach-chat",
+        "soft-surface",
+        "suggestion-chips",
+        "priority-p0"
+      ],
+      "best_for": [
+        "AI assistant",
+        "recommendation coach",
+        "wellness coach",
+        "learning coach"
+      ],
+      "pack": "packs/soft-ai-companion.md"
+    },
+    {
+      "slug": "glass-agent-command",
+      "title": "Glass Agent Command",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "ai-agent",
+        "command-ui",
+        "glass-surface",
+        "task-orchestration",
+        "precision",
+        "priority-p0"
+      ],
+      "best_for": [
+        "AI agents",
+        "workflow automation",
+        "command search",
+        "task orchestration"
+      ],
+      "pack": "packs/glass-agent-command.md"
+    },
+    {
+      "slug": "bento-productivity",
+      "title": "Bento Productivity",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "bento",
+        "productivity",
+        "workspace",
+        "modular-cards",
+        "task-dashboard",
+        "priority-p0"
+      ],
+      "best_for": [
+        "workspace",
+        "project collaboration",
+        "personal management",
+        "team dashboards"
+      ],
+      "pack": "packs/bento-productivity.md"
+    },
+    {
+      "slug": "sunny-metrics-wellness",
+      "title": "Sunny Metrics Wellness",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "wellness",
+        "health-metrics",
+        "sunny-ui",
+        "progress-cards",
+        "daily-plan",
+        "priority-p0"
+      ],
+      "best_for": [
+        "wellness",
+        "nutrition",
+        "daily fitness",
+        "habit metrics"
+      ],
+      "pack": "packs/sunny-metrics-wellness.md"
+    },
+    {
+      "slug": "capsule-camera-social",
+      "title": "Capsule Camera Social",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "camera-first",
+        "capture",
+        "capsule-controls",
+        "ugc",
+        "social-photo",
+        "priority-p0"
+      ],
+      "best_for": [
+        "camera apps",
+        "photo diary",
+        "check-in",
+        "UGC capture"
+      ],
+      "pack": "packs/capsule-camera-social.md"
+    },
+    {
+      "slug": "developer-dark-precision",
+      "title": "Developer Dark Precision",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "developer-tool",
+        "dark-ui",
+        "precision",
+        "terminal",
+        "technical-dashboard",
+        "priority-p1"
+      ],
+      "best_for": [
+        "devtools",
+        "AI coding",
+        "agent console",
+        "technical analytics"
+      ],
+      "pack": "packs/developer-dark-precision.md"
+    },
+    {
+      "slug": "dark-cinematic-creator",
+      "title": "Dark Cinematic Creator",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "creator-media",
+        "cinematic-dark",
+        "timeline",
+        "waveform",
+        "subscription",
+        "priority-p1"
+      ],
+      "best_for": [
+        "video tools",
+        "music tools",
+        "AI media",
+        "creator subscriptions"
+      ],
+      "pack": "packs/dark-cinematic-creator.md"
+    },
+    {
+      "slug": "trust-fintech-clean",
+      "title": "Trust Fintech Clean",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "fintech",
+        "trust",
+        "payment",
+        "clean-numbers",
+        "security",
+        "priority-p1"
+      ],
+      "best_for": [
+        "wallets",
+        "payments",
+        "subscriptions",
+        "insurance",
+        "account management"
+      ],
+      "pack": "packs/trust-fintech-clean.md"
+    },
+    {
+      "slug": "calm-paper-workspace",
+      "title": "Calm Paper Workspace",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "paper-ui",
+        "workspace",
+        "notes",
+        "reading",
+        "calm-productivity",
+        "priority-p1"
+      ],
+      "best_for": [
+        "notes",
+        "reading",
+        "calendar",
+        "personal management"
+      ],
+      "pack": "packs/calm-paper-workspace.md"
+    },
+    {
+      "slug": "expressive-shape-system",
+      "title": "Expressive Shape System",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "expressive-shapes",
+        "material-inspired",
+        "cross-platform",
+        "soft-geometry",
+        "consumer-utility",
+        "priority-p1"
+      ],
+      "best_for": [
+        "multi-feature apps",
+        "cross-platform utilities",
+        "light entertainment",
+        "lifestyle tools"
+      ],
+      "pack": "packs/expressive-shape-system.md"
+    },
+    {
+      "slug": "editorial-discovery-mobile",
+      "title": "Editorial Discovery Mobile",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "editorial",
+        "content-discovery",
+        "reading",
+        "topic-feed",
+        "image-text",
+        "priority-p1"
+      ],
+      "best_for": [
+        "content apps",
+        "knowledge discovery",
+        "interest feeds",
+        "topic collections"
+      ],
+      "pack": "packs/editorial-discovery-mobile.md"
+    },
+    {
+      "slug": "premium-monochrome-lifestyle",
+      "title": "Premium Monochrome Lifestyle",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "premium",
+        "monochrome",
+        "lifestyle",
+        "photography",
+        "membership",
+        "priority-p1"
+      ],
+      "best_for": [
+        "premium retail",
+        "sports",
+        "hardware",
+        "membership benefits"
+      ],
+      "pack": "packs/premium-monochrome-lifestyle.md"
+    },
+    {
+      "slug": "warm-commerce-cafe",
+      "title": "Warm Commerce Cafe",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "commerce",
+        "membership",
+        "rewards",
+        "local-service",
+        "warm-retail",
+        "priority-p1"
+      ],
+      "best_for": [
+        "retail",
+        "membership",
+        "food and drink",
+        "local services",
+        "subscription purchase"
+      ],
+      "pack": "packs/warm-commerce-cafe.md"
+    },
+    {
+      "slug": "data-rich-progress",
+      "title": "Data-Rich Progress",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "data",
+        "progress",
+        "charts",
+        "insight-cards",
+        "analytics-mobile",
+        "priority-p1"
+      ],
+      "best_for": [
+        "health progress",
+        "learning reports",
+        "operations metrics",
+        "training analysis"
+      ],
+      "pack": "packs/data-rich-progress.md"
+    },
+    {
+      "slug": "handmade-collage-social",
+      "title": "Handmade Collage Social",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "collage",
+        "ugc",
+        "sticker",
+        "interest-community",
+        "paper-cuts",
+        "priority-p1"
+      ],
+      "best_for": [
+        "young communities",
+        "interest pods",
+        "UGC collections",
+        "events"
+      ],
+      "pack": "packs/handmade-collage-social.md"
+    },
+    {
+      "slug": "neo-brutalist-youth",
+      "title": "Neo-Brutalist Youth",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "neo-brutalism",
+        "youth-campaign",
+        "bold-color",
+        "hard-shadow",
+        "poster-ui",
+        "priority-p2"
+      ],
+      "best_for": [
+        "events",
+        "creator campaigns",
+        "music drops",
+        "youth landing flows"
+      ],
+      "pack": "packs/neo-brutalist-youth.md"
+    },
+    {
+      "slug": "retro-pixel-play",
+      "title": "Retro Pixel Play",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "retro",
+        "pixel",
+        "gamified",
+        "collectible",
+        "quest",
+        "priority-p2"
+      ],
+      "best_for": [
+        "gamified tasks",
+        "collections",
+        "community challenges",
+        "reward flows"
+      ],
+      "pack": "packs/retro-pixel-play.md"
+    },
+    {
+      "slug": "cosmic-ai-futurist",
+      "title": "Cosmic AI Futurist",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "ai-futurist",
+        "cosmic",
+        "dark-ui",
+        "exploration",
+        "orbit",
+        "priority-p2"
+      ],
+      "best_for": [
+        "AI labs",
+        "science exploration",
+        "experimental creation",
+        "research products"
+      ],
+      "pack": "packs/cosmic-ai-futurist.md"
+    },
+    {
+      "slug": "calm-clinical-human",
+      "title": "Calm Clinical Human",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "clinical-trust",
+        "health-record",
+        "certificate",
+        "human-care",
+        "safety",
+        "priority-p2"
+      ],
+      "best_for": [
+        "medical",
+        "certification",
+        "health safety",
+        "compliance records"
+      ],
+      "pack": "packs/calm-clinical-human.md"
+    },
+    {
+      "slug": "bright-safety-utility",
+      "title": "Bright Safety Utility",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "safety",
+        "verification",
+        "permissions",
+        "bright-utility",
+        "account-security",
+        "priority-p2"
+      ],
+      "best_for": [
+        "account safety",
+        "identity verification",
+        "permissions",
+        "community safety",
+        "compliance steps"
+      ],
+      "pack": "packs/bright-safety-utility.md"
+    },
+    {
+      "slug": "festival-gradient-energy",
+      "title": "Festival Gradient Energy",
+      "version": "0.1.0",
+      "source_type": "curated-style-synthesis",
+      "visual_tags": [
+        "gradient",
+        "campaign",
+        "launch",
+        "festival",
+        "growth",
+        "priority-p2"
+      ],
+      "best_for": [
+        "campaigns",
+        "launch events",
+        "membership growth",
+        "limited-time play"
+      ],
+      "pack": "packs/festival-gradient-energy.md"
+    }
+  ]
+}

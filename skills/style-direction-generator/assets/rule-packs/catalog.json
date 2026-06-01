@@ -1,0 +1,77 @@
+{
+  "version": "0.1.0",
+  "purpose": "Composable rule packs layered on top of a base visual style pack. These are not default themes.",
+  "layers": [
+    {
+      "id": "platform",
+      "description": "Platform or design-system tendency. Apply only when the product platform or brief calls for it."
+    },
+    {
+      "id": "feature",
+      "description": "Feature-specific UI structure rules. Apply only when the PRD contains that feature family."
+    },
+    {
+      "id": "asset",
+      "description": "Asset style system rules for icons, illustrations, stickers, photos, 3D objects, and AI-generated image prompts."
+    }
+  ],
+  "packs": [
+    {
+      "slug": "material-3-expressive",
+      "title": "Material 3 Expressive",
+      "version": "0.1.0",
+      "layer": "platform",
+      "trigger_when": [
+        "Android app",
+        "cross-platform app with Android parity",
+        "Google Material direction requested",
+        "young consumer app needs more expressive controls"
+      ],
+      "avoid_when": [
+        "strict iOS-only design",
+        "conservative enterprise workflow",
+        "regulated or clinical product needing neutral authority"
+      ],
+      "pack": "platform/material-3-expressive.md"
+    },
+    {
+      "slug": "ai-native-ui",
+      "title": "AI Native UI",
+      "version": "0.1.0",
+      "layer": "feature",
+      "trigger_when": [
+        "AI assistant",
+        "AI generation",
+        "personalized recommendation",
+        "automated analysis",
+        "smart matching",
+        "agentic workflow"
+      ],
+      "avoid_when": [
+        "no AI feature in the PRD",
+        "AI is only internal tooling and not visible to users"
+      ],
+      "pack": "feature/ai-native-ui.md"
+    },
+    {
+      "slug": "asset-style-generator",
+      "title": "Asset Style Generator",
+      "version": "0.1.0",
+      "layer": "asset",
+      "trigger_when": [
+        "icon style needs definition",
+        "illustration style needs definition",
+        "photo style needs definition",
+        "sticker or badge assets are needed",
+        "3D or generated image style is needed",
+        "asset prompts should be generated",
+        "visual direction needs a reusable asset system"
+      ],
+      "avoid_when": [
+        "the task is only final bitmap generation",
+        "the user already provided a locked asset system with no requested changes"
+      ],
+      "pack": "asset/asset-style-generator.md"
+    }
+  ]
+}

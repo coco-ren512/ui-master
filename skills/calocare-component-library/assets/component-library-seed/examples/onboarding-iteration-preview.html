@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CaloCare Onboarding Iteration Preview</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../components.css">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px;
+      background: #f4f6f7;
+      color: var(--cc-text-primary);
+      font-family: var(--cc-font);
+      overflow: auto;
+    }
+
+    .page {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      color: var(--cc-text-primary);
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      max-width: 880px;
+      margin: 0;
+      color: #58636a;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .hero-note {
+      width: 280px;
+      padding: 14px 16px;
+      border: 1px solid #dce6df;
+      border-radius: 18px;
+      background: #fff;
+      box-shadow: 0 10px 28px rgba(37, 50, 65, 0.07);
+      color: #526159;
+      font-size: 13px;
+      line-height: 19px;
+    }
+
+    .hero-note strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--cc-text-primary);
+      font-size: 14px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, 390px);
+      justify-content: center;
+      gap: 28px 32px;
+    }
+
+    .screen-card {
+      min-width: 0;
+    }
+
+    .screen-card h2 {
+      margin: 0 0 8px;
+      color: var(--cc-text-primary);
+      font-size: 18px;
+      line-height: 24px;
+    }
+
+    .screen-card p {
+      margin: 0 0 12px;
+      color: var(--cc-text-secondary);
+      font-size: 13px;
+      line-height: 18px;
+    }
+
+    .wb-title {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 112px;
+      margin: 0;
+      color: #333333;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: 0;
+      text-align: center;
+    }
+
+    .wb-title span {
+      display: block;
+    }
+
+    .wb-option-stack {
+      position: absolute;
+      left: 32px;
+      right: 32px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .wb-option-card {
+      display: flex;
+      align-items: center;
+      min-height: 76px;
+      padding: 0 16px 0 12px;
+      border: 1px solid var(--cc-border-option-list);
+      border-radius: 18px;
+      background: var(--cc-option-list-bg);
+    }
+
+    .wb-option-icon {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      width: 50px;
+      height: 50px;
+      margin-right: 16px;
+      border-radius: 50%;
+      background: #d8d8d8;
+      color: #ff7109;
+    }
+
+    .wb-option-icon--special {
+      background: #e2e2e2;
+    }
+
+    .wb-option-icon svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .wb-option-text {
+      min-width: 0;
+      color: #2f3f57;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+
+    .wb-screen {
+      position: relative;
+      width: 390px;
+      height: 844px;
+      overflow: hidden;
+      border-radius: 0;
+      background: #fff;
+    }
+
+    .wb-screen .cc-primary-button {
+      left: 25px;
+      right: 25px;
+      width: auto;
+    }
+
+    .wb-screen .cc-nav-progress {
+      left: 24px;
+      top: 63px;
+      width: 242px;
+    }
+
+    .wb-screen .cc-progress {
+      width: 132px;
+    }
+
+    .wb-screen .cc-progress span {
+      width: var(--cc-progress-value, 46px);
+    }
+
+    .wb-screen--short .wb-option-stack {
+      top: 258px;
+    }
+
+    .wb-screen--mid .wb-option-stack {
+      top: 314px;
+    }
+
+    .wb-screen--long .wb-option-stack {
+      top: 432px;
+    }
+
+    .wb-screen--short .cc-primary-button,
+    .wb-screen--mid .cc-primary-button,
+    .wb-screen--long .cc-primary-button {
+      position: absolute;
+      bottom: 60px;
+    }
+
+    .wb-screen--short .wb-title {
+      top: 122px;
+    }
+
+    .wb-screen--mid .wb-title {
+      top: 122px;
+    }
+
+    .wb-screen--long .wb-title {
+      top: 120px;
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="wb-icon-back" viewBox="0 0 24 24">
+      <path d="M15 5 8 12l7 7"></path>
+    </symbol>
+    <symbol id="wb-icon-thumb" viewBox="0 0 24 24">
+      <path d="M6.5 11.2h2.3v8.3H6.5z"></path>
+      <path d="M8.8 11.4 12 6.7c.4-.6 1.1-1 1.8-1h.1c.9 0 1.7.6 1.9 1.5l.6 2.4h3.8c.8 0 1.5.6 1.5 1.4 0 .2 0 .4-.1.6l-1.1 4.7c-.2.9-1 1.6-1.9 1.6H10c-.8 0-1.6-.4-2-1.1l-.6-1.1"></path>
+      <path d="M18 4.5l.5 1.3 1.3.5-1.3.5-.5 1.3-.5-1.3-1.3-.5 1.3-.5z"></path>
+    </symbol>
+  </svg>
+
+  <main class="page">
+    <header class="hero">
+      <div>
+        <h1>启动页迭代预览</h1>
+        <p>把白板里的 6 个 onboarding 页面先做成可对照的本地预览，标题折行、进度条、卡片高度、底部 CTA 和灰色占位图标都按 390 × 844 的节奏先锁住。</p>
+      </div>
+      <div class="hero-note">
+        <strong>当前策略</strong>
+        灰色圆点先作为占位图标，健康页第一项补一个手绘 thumbs-up；后续再接正式 icon 资产，不动页面结构。
+      </div>
+    </header>
+
+    <section class="gallery">
+      <article class="screen-card">
+        <h2>01. Challenge time</h2>
+        <p>4 选项，短进度条。</p>
+        <div class="wb-screen wb-screen--mid">
+          <div class="cc-status-bar" aria-hidden="true">
+            <div class="cc-status-time">9:41</div>
+            <div class="cc-status-icons">
+              <div class="cc-signal"><span></span><span></span><span></span><span></span></div>
+              <div class="cc-wifi"><i></i></div>
+              <div class="cc-battery"></div>
+            </div>
+          </div>
+          <div class="cc-nav-progress">
+            <button class="cc-back" aria-label="Back"><svg class="cc-icon"><use href="#wb-icon-back"></use></svg></button>
+            <div class="cc-progress" style="--cc-progress-value: 46px;"><span></span></div>
+          </div>
+          <h1 class="wb-title">
+            <span>Challenge time!</span>
+            <span>How many days in a row</span>
+            <span>can you track?</span>
+          </h1>
+          <div class="wb-option-stack">
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">50 days (Unstoppable)</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">30 days (Incredible)</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">14 days (Great)</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">7 days (Good)</div>
+            </div>
+          </div>
+          <button class="cc-primary-button">Continue</button>
+        </div>
+      </article>
+
+      <article class="screen-card">
+        <h2>02. Habits</h2>
+        <p>5 选项，短进度条。</p>
+        <div class="wb-screen wb-screen--short">
+          <div class="cc-status-bar" aria-hidden="true">
+            <div class="cc-status-time">9:41</div>
+            <div class="cc-status-icons">
+              <div class="cc-signal"><span></span><span></span><span></span><span></span></div>
+              <div class="cc-wifi"><i></i></div>
+              <div class="cc-battery"></div>
+            </div>
+          </div>
+          <div class="cc-nav-progress">
+            <button class="cc-back" aria-label="Back"><svg class="cc-icon"><use href="#wb-icon-back"></use></svg></button>
+            <div class="cc-progress" style="--cc-progress-value: 46px;"><span></span></div>
+          </div>
+          <h1 class="wb-title">
+            <span>Do you have any of the</span>
+            <span>following habits?</span>
+          </h1>
+          <div class="wb-option-stack">
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I eat late at night</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I can’t resist sweets</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I get snack attacks</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I rely on soda</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I love fried food</div>
+            </div>
+          </div>
+          <button class="cc-primary-button">Continue</button>
+        </div>
+      </article>
+
+      <article class="screen-card">
+        <h2>03. Health concerns</h2>
+        <p>第一项补一个手绘 icon，其余先用灰圈占位。</p>
+        <div class="wb-screen wb-screen--short">
+          <div class="cc-status-bar" aria-hidden="true">
+            <div class="cc-status-time">9:41</div>
+            <div class="cc-status-icons">
+              <div class="cc-signal"><span></span><span></span><span></span><span></span></div>
+              <div class="cc-wifi"><i></i></div>
+              <div class="cc-battery"></div>
+            </div>
+          </div>
+          <div class="cc-nav-progress">
+            <button class="cc-back" aria-label="Back"><svg class="cc-icon"><use href="#wb-icon-back"></use></svg></button>
+            <div class="cc-progress" style="--cc-progress-value: 46px;"><span></span></div>
+          </div>
+          <h1 class="wb-title">
+            <span>Do you have any health</span>
+            <span>concerns?</span>
+          </h1>
+          <div class="wb-option-stack">
+            <div class="wb-option-card">
+              <div class="wb-option-icon wb-option-icon--special">
+                <svg class="cc-icon" style="color:var(--cc-orange);"><use href="#wb-icon-thumb"></use></svg>
+              </div>
+              <div class="wb-option-text">I don’t have any of these</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">Hypertension</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">High Cholesterol</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">Obesity</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">Heart Disease</div>
+            </div>
+          </div>
+          <button class="cc-primary-button">Continue</button>
+        </div>
+      </article>
+
+      <article class="screen-card">
+        <h2>04. Meals per day</h2>
+        <p>4 选项，长进度条。</p>
+        <div class="wb-screen wb-screen--mid">
+          <div class="cc-status-bar" aria-hidden="true">
+            <div class="cc-status-time">9:41</div>
+            <div class="cc-status-icons">
+              <div class="cc-signal"><span></span><span></span><span></span><span></span></div>
+              <div class="cc-wifi"><i></i></div>
+              <div class="cc-battery"></div>
+            </div>
+          </div>
+          <div class="cc-nav-progress">
+            <button class="cc-back" aria-label="Back"><svg class="cc-icon"><use href="#wb-icon-back"></use></svg></button>
+            <div class="cc-progress" style="--cc-progress-value: 92px;"><span></span></div>
+          </div>
+          <h1 class="wb-title">
+            <span>How many meals do you</span>
+            <span>have per day?</span>
+          </h1>
+          <div class="wb-option-stack">
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">4 meals</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">3 meals</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">2 meals</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">1 meals</div>
+            </div>
+          </div>
+          <button class="cc-primary-button">Continue</button>
+        </div>
+      </article>
+
+      <article class="screen-card">
+        <h2>05. Cooking skill</h2>
+        <p>3 选项，长进度条。</p>
+        <div class="wb-screen wb-screen--long">
+          <div class="cc-status-bar" aria-hidden="true">
+            <div class="cc-status-time">9:41</div>
+            <div class="cc-status-icons">
+              <div class="cc-signal"><span></span><span></span><span></span><span></span></div>
+              <div class="cc-wifi"><i></i></div>
+              <div class="cc-battery"></div>
+            </div>
+          </div>
+          <div class="cc-nav-progress">
+            <button class="cc-back" aria-label="Back"><svg class="cc-icon"><use href="#wb-icon-back"></use></svg></button>
+            <div class="cc-progress" style="--cc-progress-value: 92px;"><span></span></div>
+          </div>
+          <h1 class="wb-title">
+            <span>How would you describe</span>
+            <span>your cooking still?</span>
+          </h1>
+          <div class="wb-option-stack">
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I’m an expert cook</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I’m learning to be a cook</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">I don’t know how to cook</div>
+            </div>
+          </div>
+          <button class="cc-primary-button">Continue</button>
+        </div>
+      </article>
+
+      <article class="screen-card">
+        <h2>06. Time willing</h2>
+        <p>4 选项，长进度条。</p>
+        <div class="wb-screen wb-screen--mid">
+          <div class="cc-status-bar" aria-hidden="true">
+            <div class="cc-status-time">9:41</div>
+            <div class="cc-status-icons">
+              <div class="cc-signal"><span></span><span></span><span></span><span></span></div>
+              <div class="cc-wifi"><i></i></div>
+              <div class="cc-battery"></div>
+            </div>
+          </div>
+          <div class="cc-nav-progress">
+            <button class="cc-back" aria-label="Back"><svg class="cc-icon"><use href="#wb-icon-back"></use></svg></button>
+            <div class="cc-progress" style="--cc-progress-value: 92px;"><span></span></div>
+          </div>
+          <h1 class="wb-title">
+            <span>How much time are you</span>
+            <span>willing to put in for each</span>
+            <span>meal?</span>
+          </h1>
+          <div class="wb-option-stack">
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">&lt; 15 min</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">15–30 min</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">30–60 min</div>
+            </div>
+            <div class="wb-option-card">
+              <div class="wb-option-icon"></div>
+              <div class="wb-option-text">&gt; 60 min</div>
+            </div>
+          </div>
+          <button class="cc-primary-button">Continue</button>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

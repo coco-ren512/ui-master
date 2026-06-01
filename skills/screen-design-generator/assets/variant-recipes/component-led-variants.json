@@ -1,0 +1,22 @@
+{
+  "card-first": {
+    "primarySections": ["hero", "data-card", "card-grid"],
+    "componentBias": "Card / Metric / Progress",
+    "useWhen": "稳妥、可扫读、数据可信"
+  },
+  "hero-first": {
+    "primarySections": ["hero", "cta-block"],
+    "componentBias": "Hero Card / Primary Button / Badge",
+    "useWhen": "风格化、品牌记忆、0-1"
+  },
+  "action-first": {
+    "primarySections": ["cta-block", "card-grid"],
+    "componentBias": "Button / Quick Action / List Item",
+    "useWhen": "任务优先、效率优先"
+  },
+  "grid-first": {
+    "primarySections": ["card-grid", "data-card"],
+    "componentBias": "Card Grid / Data Card",
+    "useWhen": "多指标并列、对比优先"
+  }
+}

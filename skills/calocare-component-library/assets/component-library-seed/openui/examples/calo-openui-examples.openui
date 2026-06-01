@@ -1,0 +1,23 @@
+# CaloCare OpenUI Lang sketches
+
+# Onboarding choice screen
+root = CaloScreen("onboarding", "Gender choice", [status, nav, title, choices, cta])
+status = StatusBar("9:41")
+nav = NavProgress(33)
+title = OnboardingTitle(["What's your gender?"], "")
+choices = OptionList(["Male", "Female", "Non-binary"], 1)
+cta = PrimaryButton("Continue", "primary")
+
+# Search quick log screen
+root = CaloScreen("app", "Search", [status, search, grid, tabs, row1, row2])
+status = StatusBar("9:41")
+search = SearchField("Egg toast", true)
+grid = QuickLogGrid(true)
+tabs = TextSwitchTabs(["Recent", "My Meal", "My Food", "Favorites"], 0)
+row1 = FoodRow("Egg toast", "80 cal / 1 extra large", "egg", "add")
+row2 = FoodRow("Beef bowl", "120 cal / 100 g", "beef", "check")
+
+# Progress analytics screen card
+root = CaloScreen("app", "Progress", [status, chart])
+status = StatusBar("9:41")
+chart = AnalyticsChartCard("M", "56.7 kg", "67.5 kg", "1.8 kg")

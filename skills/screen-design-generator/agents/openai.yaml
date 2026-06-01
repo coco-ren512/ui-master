@@ -1,0 +1,7 @@
+interface:
+  display_name: "Screen Design Generator"
+  short_description: "Generate homepage variants and five states in Pencil from briefs and component libraries."
+  brand_color: "#2563EB"
+  default_prompt: "Use $screen-design-generator to validate upstream briefs, decompose a home screen, plan safe / expressive / alternate variants, generate them in Pencil, add five states, self-check, and hand off the result."
+policy:
+  allow_implicit_invocation: true

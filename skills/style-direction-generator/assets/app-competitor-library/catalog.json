@@ -1,0 +1,639 @@
+{
+  "version": "0.1.0",
+  "purpose": "Starter app competitor assets for style direction generation.",
+  "copyright_note": "No third-party screenshots or protected brand assets are bundled. Cards contain analysis notes and source placeholders only.",
+  "source_sites": [
+    "https://pageflows.com/ios/",
+    "https://mobbin.com/discover/apps/ios/latest",
+    "https://refero.design/apps/search?app_id[id][]=239",
+    "https://www.qimai.cn/"
+  ],
+  "apps": [
+    {
+      "slug": "apple-health",
+      "name": "Apple Health",
+      "category": "Health Platform",
+      "platform": "iOS",
+      "tone_tags": [
+        "clinical-trust",
+        "utility-first",
+        "data-rich-progress"
+      ],
+      "useful_flows": [
+        "Home / Today",
+        "Progress / Analytics",
+        "Detail / Result",
+        "Settings / Profile"
+      ],
+      "asset_tags": [
+        "line-rounded",
+        "data-glyph",
+        "clinical-clean"
+      ],
+      "card": "apps/apple-health.md"
+    },
+    {
+      "slug": "myfitnesspal",
+      "name": "MyFitnessPal",
+      "category": "Nutrition Tracker",
+      "platform": "iOS",
+      "tone_tags": [
+        "everyday-coach",
+        "data-rich-progress",
+        "utility-first"
+      ],
+      "useful_flows": [
+        "Search / Discover",
+        "Log / Track",
+        "Progress / Analytics",
+        "Subscription / Paywall"
+      ],
+      "asset_tags": [
+        "food-closeup",
+        "data-glyph",
+        "line-rounded"
+      ],
+      "card": "apps/myfitnesspal.md"
+    },
+    {
+      "slug": "lose-it",
+      "name": "Lose It!",
+      "category": "Nutrition Tracker",
+      "platform": "iOS",
+      "tone_tags": [
+        "playful-wellness",
+        "everyday-coach"
+      ],
+      "useful_flows": [
+        "Onboarding",
+        "Log / Track",
+        "Achievement / badge",
+        "Subscription / Paywall"
+      ],
+      "asset_tags": [
+        "filled-soft",
+        "achievement-badge",
+        "food-closeup"
+      ],
+      "card": "apps/lose-it.md"
+    },
+    {
+      "slug": "lifesum",
+      "name": "Lifesum",
+      "category": "Nutrition Tracker",
+      "platform": "iOS",
+      "tone_tags": [
+        "calm-editorial",
+        "everyday-coach",
+        "playful-wellness"
+      ],
+      "useful_flows": [
+        "Onboarding",
+        "Plan / Recommendation",
+        "Log / Track",
+        "Content article"
+      ],
+      "asset_tags": [
+        "soft-human",
+        "food-closeup",
+        "filled-soft"
+      ],
+      "card": "apps/lifesum.md"
+    },
+    {
+      "slug": "cronometer",
+      "name": "Cronometer",
+      "category": "Nutrition Tracker",
+      "platform": "iOS",
+      "tone_tags": [
+        "data-rich-progress",
+        "utility-first"
+      ],
+      "useful_flows": [
+        "Data entry form",
+        "Chart detail",
+        "Progress / Analytics",
+        "Detail / Result"
+      ],
+      "asset_tags": [
+        "data-glyph",
+        "line-rounded"
+      ],
+      "card": "apps/cronometer.md"
+    },
+    {
+      "slug": "noom",
+      "name": "Noom",
+      "category": "Habit / Coaching",
+      "platform": "iOS",
+      "tone_tags": [
+        "everyday-coach",
+        "calm-editorial"
+      ],
+      "useful_flows": [
+        "Onboarding",
+        "Coach chat",
+        "Plan / Recommendation",
+        "Content article"
+      ],
+      "asset_tags": [
+        "soft-human",
+        "minimal-spot",
+        "real-lifestyle"
+      ],
+      "card": "apps/noom.md"
+    },
+    {
+      "slug": "fitbit",
+      "name": "Fitbit",
+      "category": "Fitness / Performance",
+      "platform": "iOS",
+      "tone_tags": [
+        "data-rich-progress",
+        "everyday-coach"
+      ],
+      "useful_flows": [
+        "Home / Today",
+        "Progress / Analytics",
+        "Achievement / badge",
+        "Settings / Profile"
+      ],
+      "asset_tags": [
+        "badge-glyph",
+        "data-glyph",
+        "fitness-action"
+      ],
+      "card": "apps/fitbit.md"
+    },
+    {
+      "slug": "whoop",
+      "name": "WHOOP",
+      "category": "Fitness / Performance",
+      "platform": "iOS",
+      "tone_tags": [
+        "premium-performance",
+        "data-rich-progress"
+      ],
+      "useful_flows": [
+        "Dashboard summary",
+        "Chart detail",
+        "Plan / Recommendation",
+        "Progress / Analytics"
+      ],
+      "asset_tags": [
+        "data-glyph",
+        "fitness-action"
+      ],
+      "card": "apps/whoop.md"
+    },
+    {
+      "slug": "strava",
+      "name": "Strava",
+      "category": "Fitness / Performance",
+      "platform": "iOS",
+      "tone_tags": [
+        "community-energy",
+        "data-rich-progress"
+      ],
+      "useful_flows": [
+        "Home / Today",
+        "Activity detail",
+        "Progress / Analytics",
+        "Community feed"
+      ],
+      "asset_tags": [
+        "fitness-action",
+        "badge-glyph",
+        "line-rounded"
+      ],
+      "card": "apps/strava.md"
+    },
+    {
+      "slug": "headspace",
+      "name": "Headspace",
+      "category": "Mental Wellness",
+      "platform": "iOS",
+      "tone_tags": [
+        "playful-wellness",
+        "calm-editorial"
+      ],
+      "useful_flows": [
+        "Onboarding",
+        "Discover",
+        "Content article",
+        "Progress / Analytics"
+      ],
+      "asset_tags": [
+        "soft-human",
+        "minimal-spot",
+        "abstract-shape"
+      ],
+      "card": "apps/headspace.md"
+    },
+    {
+      "slug": "calm",
+      "name": "Calm",
+      "category": "Mental Wellness",
+      "platform": "iOS",
+      "tone_tags": [
+        "calm-editorial",
+        "premium-performance"
+      ],
+      "useful_flows": [
+        "Onboarding",
+        "Discover",
+        "Content article",
+        "Subscription / Paywall"
+      ],
+      "asset_tags": [
+        "real-lifestyle",
+        "editorial-scene"
+      ],
+      "card": "apps/calm.md"
+    },
+    {
+      "slug": "flo",
+      "name": "Flo",
+      "category": "Health Platform",
+      "platform": "iOS",
+      "tone_tags": [
+        "everyday-coach",
+        "clinical-trust",
+        "calm-editorial"
+      ],
+      "useful_flows": [
+        "Onboarding",
+        "Log / Track",
+        "Plan / Recommendation",
+        "Content article"
+      ],
+      "asset_tags": [
+        "soft-human",
+        "symbolic-health",
+        "minimal-spot"
+      ],
+      "card": "apps/flo.md"
+    },
+    {
+      "slug": "oura",
+      "name": "Oura",
+      "category": "Fitness / Performance",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "premium-performance",
+        "calm-editorial",
+        "data-rich-progress"
+      ],
+      "useful_flows": [
+        "Onboarding / Device setup",
+        "Dashboard summary",
+        "Sleep / Readiness detail",
+        "Chart detail"
+      ],
+      "asset_tags": [
+        "data-glyph",
+        "product-context",
+        "line-rounded"
+      ],
+      "card": "apps/oura.md"
+    },
+    {
+      "slug": "peloton",
+      "name": "Peloton",
+      "category": "Fitness / Performance",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "premium-performance",
+        "community-energy"
+      ],
+      "useful_flows": [
+        "Discover / Course",
+        "Class detail",
+        "Workout player",
+        "Subscription / Paywall"
+      ],
+      "asset_tags": [
+        "fitness-action",
+        "badge-glyph",
+        "real-lifestyle"
+      ],
+      "card": "apps/peloton.md"
+    },
+    {
+      "slug": "nike-training-club",
+      "name": "Nike Training Club",
+      "category": "Fitness / Performance",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "premium-performance",
+        "editorial-athletic"
+      ],
+      "useful_flows": [
+        "Onboarding",
+        "Discover / Workout",
+        "Program detail",
+        "Workout player"
+      ],
+      "asset_tags": [
+        "fitness-action",
+        "line-rounded",
+        "real-lifestyle"
+      ],
+      "card": "apps/nike-training-club.md"
+    },
+    {
+      "slug": "ww",
+      "name": "WW",
+      "category": "Nutrition Tracker",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "everyday-coach",
+        "clinical-trust",
+        "calm-editorial"
+      ],
+      "useful_flows": [
+        "Onboarding / Goal setup",
+        "Food search",
+        "Log / Track",
+        "Plan / Coaching"
+      ],
+      "asset_tags": [
+        "food-closeup",
+        "filled-soft",
+        "minimal-spot"
+      ],
+      "card": "apps/ww.md"
+    },
+    {
+      "slug": "talkspace",
+      "name": "Talkspace",
+      "category": "Mental Wellness",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "clinical-trust",
+        "calm-editorial",
+        "everyday-coach"
+      ],
+      "useful_flows": [
+        "Onboarding / Assessment",
+        "Provider matching",
+        "Messaging / Session",
+        "Plan selection"
+      ],
+      "asset_tags": [
+        "soft-human",
+        "line-rounded",
+        "clinical-clean"
+      ],
+      "card": "apps/talkspace.md"
+    },
+    {
+      "slug": "zocdoc",
+      "name": "Zocdoc",
+      "category": "Medical / Clinical",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "clinical-trust",
+        "utility-first",
+        "marketplace-clear"
+      ],
+      "useful_flows": [
+        "Search / Specialty",
+        "Provider result list",
+        "Provider detail",
+        "Time slot selection"
+      ],
+      "asset_tags": [
+        "line-rounded",
+        "clinical-clean",
+        "provider-photo"
+      ],
+      "card": "apps/zocdoc.md"
+    },
+    {
+      "slug": "noplace",
+      "name": "Noplace",
+      "category": "Social / Community",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "gen-z-social",
+        "youthful-bright",
+        "community-energy"
+      ],
+      "useful_flows": [
+        "Onboarding / Profile setup",
+        "Home / Discovery",
+        "Search / Discover",
+        "Profile detail"
+      ],
+      "asset_tags": [
+        "sticker-glyph",
+        "line-rounded",
+        "badge-glyph"
+      ],
+      "card": "apps/noplace.md"
+    },
+    {
+      "slug": "bereal",
+      "name": "BeReal",
+      "category": "Social / Community",
+      "platform": "iOS / Android",
+      "market": "US / Europe",
+      "tone_tags": [
+        "authentic-social",
+        "community-energy",
+        "utility-first"
+      ],
+      "useful_flows": [
+        "Home / Feed",
+        "Camera capture",
+        "Friend reactions",
+        "Profile / Memories"
+      ],
+      "asset_tags": [
+        "solid-interface",
+        "real-lifestyle",
+        "line-rounded"
+      ],
+      "card": "apps/bereal.md"
+    },
+    {
+      "slug": "lapse",
+      "name": "Lapse",
+      "category": "Social / Community",
+      "platform": "iOS",
+      "market": "US / Europe",
+      "tone_tags": [
+        "tactile-human",
+        "authentic-social",
+        "calm-editorial"
+      ],
+      "useful_flows": [
+        "Camera capture",
+        "Photo reveal",
+        "Friend sharing",
+        "Profile / Memories"
+      ],
+      "asset_tags": [
+        "real-lifestyle",
+        "line-rounded",
+        "product-context"
+      ],
+      "card": "apps/lapse.md"
+    },
+    {
+      "slug": "discord",
+      "name": "Discord",
+      "category": "Social / Community",
+      "platform": "iOS / Android / Web",
+      "market": "US / Europe",
+      "tone_tags": [
+        "community-energy",
+        "utility-first",
+        "dark-neon-entertainment"
+      ],
+      "useful_flows": [
+        "Server / Community navigation",
+        "Channel chat",
+        "Voice / Hangout",
+        "Moderation states"
+      ],
+      "asset_tags": [
+        "solid-interface",
+        "badge-glyph",
+        "line-rounded"
+      ],
+      "card": "apps/discord.md"
+    },
+    {
+      "slug": "pinterest",
+      "name": "Pinterest",
+      "category": "Visual Discovery",
+      "platform": "iOS / Android / Web",
+      "market": "US / Europe",
+      "tone_tags": [
+        "visual-discovery",
+        "lifestyle",
+        "tactile-human"
+      ],
+      "useful_flows": [
+        "Home / Inspiration feed",
+        "Search / Discover",
+        "Pin detail",
+        "Save / Board organization"
+      ],
+      "asset_tags": [
+        "real-lifestyle",
+        "product-context",
+        "line-rounded"
+      ],
+      "card": "apps/pinterest.md"
+    },
+    {
+      "slug": "character-ai",
+      "name": "Character.AI",
+      "category": "AI Companion",
+      "platform": "iOS / Android / Web",
+      "market": "US / Europe",
+      "tone_tags": [
+        "ai-native-companion",
+        "community-energy",
+        "entertainment"
+      ],
+      "useful_flows": [
+        "Character discovery",
+        "Chat thread",
+        "Character profile",
+        "Creation / Personalization"
+      ],
+      "asset_tags": [
+        "duotone-rounded",
+        "soft-human",
+        "badge-glyph"
+      ],
+      "card": "apps/character-ai.md"
+    },
+    {
+      "slug": "duolingo",
+      "name": "Duolingo",
+      "category": "Learning / EdTech",
+      "platform": "iOS / Android / Web",
+      "market": "US / Europe",
+      "tone_tags": [
+        "playful-wellness",
+        "structured-edtech",
+        "youthful-bright"
+      ],
+      "useful_flows": [
+        "Onboarding / Placement",
+        "Lesson path",
+        "Exercise / Feedback",
+        "Streak / Progress"
+      ],
+      "asset_tags": [
+        "filled-soft",
+        "badge-glyph",
+        "achievement-badge"
+      ],
+      "card": "apps/duolingo.md"
+    },
+    {
+      "slug": "canva",
+      "name": "Canva",
+      "category": "Creator Tool",
+      "platform": "iOS / Android / Web",
+      "market": "US / Europe",
+      "tone_tags": [
+        "creator-playground",
+        "visual-discovery",
+        "ai-native-ui"
+      ],
+      "useful_flows": [
+        "Template discovery",
+        "Editor canvas",
+        "Asset search",
+        "Export / Share"
+      ],
+      "asset_tags": [
+        "solid-interface",
+        "line-rounded",
+        "product-context"
+      ],
+      "card": "apps/canva.md"
+    }
+  ],
+  "style_directions": [
+    {
+      "slug": "clinical-trust",
+      "name": "Clinical Trust",
+      "card": "style-directions/clinical-trust.md"
+    },
+    {
+      "slug": "everyday-coach",
+      "name": "Everyday Coach",
+      "card": "style-directions/everyday-coach.md"
+    },
+    {
+      "slug": "data-rich-progress",
+      "name": "Data-rich Progress",
+      "card": "style-directions/data-rich-progress.md"
+    },
+    {
+      "slug": "playful-wellness",
+      "name": "Playful Wellness",
+      "card": "style-directions/playful-wellness.md"
+    },
+    {
+      "slug": "premium-performance",
+      "name": "Premium Performance",
+      "card": "style-directions/premium-performance.md"
+    }
+  ]
+}

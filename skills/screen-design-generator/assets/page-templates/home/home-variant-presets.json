@@ -1,0 +1,38 @@
+{
+  "pageType": "home",
+  "variants": [
+    {
+      "id": "A",
+      "name": "稳妥版",
+      "stylePack": "primary",
+      "density": "medium",
+      "layoutStrategy": "template-default",
+      "heroStyle": "metric-card",
+      "sectionOrder": ["nav-bar", "hero", "data-card", "card-grid", "cta-block", "tab-bar"],
+      "ctaStrength": "medium",
+      "riskPosture": "conservative"
+    },
+    {
+      "id": "B",
+      "name": "风格化版",
+      "stylePack": "primary",
+      "density": "loose",
+      "layoutStrategy": "hero-led",
+      "heroStyle": "large-narrative",
+      "sectionOrder": ["nav-bar", "hero", "cta-block", "data-card", "card-grid", "tab-bar"],
+      "ctaStrength": "strong",
+      "riskPosture": "expressive-but-safe"
+    },
+    {
+      "id": "C",
+      "name": "异维度版",
+      "stylePack": "secondary-or-structure-shift",
+      "density": "compact-or-medium",
+      "layoutStrategy": "grid-led",
+      "heroStyle": "compact-summary",
+      "sectionOrder": ["nav-bar", "card-grid", "data-card", "cta-block", "hero", "tab-bar"],
+      "ctaStrength": "contextual",
+      "riskPosture": "exploratory"
+    }
+  ]
+}

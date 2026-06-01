@@ -1,0 +1,10 @@
+{
+  "section": "tab-bar",
+  "parentPlaceholder": "{{parentId}}",
+  "operations": [
+    "tabs=I(\"{{parentId}}\",{type:\"frame\",name:\"Tab Bar\",layout:\"horizontal\",gap:8,padding:10,width:\"fill_container\",height:72,cornerRadius:24,fill:\"$color.surface.elevated\",strokeColor:\"$color.border.subtle\",strokeThickness:1})",
+    "tab1=I(tabs,{type:\"text\",content:\"{{tab1}}\",fontSize:12,fontWeight:\"semibold\",textColor:\"$color.action.primary\",width:\"fill_container\"})",
+    "tab2=I(tabs,{type:\"text\",content:\"{{tab2}}\",fontSize:12,textColor:\"$color.text.secondary\",width:\"fill_container\"})",
+    "tab3=I(tabs,{type:\"text\",content:\"{{tab3}}\",fontSize:12,textColor:\"$color.text.secondary\",width:\"fill_container\"})"
+  ]
+}

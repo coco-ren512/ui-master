@@ -1,0 +1,14 @@
+{
+  "section": "card-grid",
+  "parentPlaceholder": "{{parentId}}",
+  "operations": [
+    "grid=I(\"{{parentId}}\",{type:\"frame\",name:\"Card Grid\",layout:\"vertical\",gap:12,width:\"fill_container\"})",
+    "row1=I(grid,{type:\"frame\",layout:\"horizontal\",gap:12,width:\"fill_container\"})",
+    "card1=I(row1,{type:\"frame\",layout:\"vertical\",gap:8,padding:16,width:\"fill_container\",height:112,cornerRadius:20,fill:\"$color.surface.card\",strokeColor:\"$color.border.subtle\",strokeThickness:1})",
+    "card1Label=I(card1,{type:\"text\",content:\"{{card1Label}}\",fontSize:13,textColor:\"$color.text.secondary\"})",
+    "card1Value=I(card1,{type:\"text\",content:\"{{card1Value}}\",fontSize:24,fontWeight:\"semibold\",textColor:\"$color.text.primary\"})",
+    "card2=I(row1,{type:\"frame\",layout:\"vertical\",gap:8,padding:16,width:\"fill_container\",height:112,cornerRadius:20,fill:\"$color.surface.card\",strokeColor:\"$color.border.subtle\",strokeThickness:1})",
+    "card2Label=I(card2,{type:\"text\",content:\"{{card2Label}}\",fontSize:13,textColor:\"$color.text.secondary\"})",
+    "card2Value=I(card2,{type:\"text\",content:\"{{card2Value}}\",fontSize:24,fontWeight:\"semibold\",textColor:\"$color.text.primary\"})"
+  ]
+}

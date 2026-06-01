@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "case-health-wellness-sparse-0to1",
+      "industry": "health-wellness",
+      "stage": "0-1",
+      "mode": "Standard",
+      "file": "case-health-wellness-sparse-0to1.md"
+    },
+    {
+      "id": "case-fintech-rich-0to1",
+      "industry": "fintech-payments",
+      "stage": "0-1",
+      "mode": "Fast",
+      "file": "case-fintech-rich-0to1.md"
+    },
+    {
+      "id": "case-ai-productivity-iteration",
+      "industry": "ai-productivity",
+      "stage": "iteration",
+      "mode": "Standard",
+      "file": "case-ai-productivity-iteration.md"
+    },
+    {
+      "id": "case-social-community-redcard",
+      "industry": "social-community",
+      "stage": "0-1",
+      "mode": "Standard",
+      "file": "case-social-community-redcard.md"
+    },
+    {
+      "id": "case-efficiency-saas-b2b",
+      "industry": "efficiency-saas",
+      "stage": "0-1",
+      "mode": "Standard",
+      "file": "case-efficiency-saas-b2b.md"
+    },
+    {
+      "id": "case-photo-video-0to1",
+      "industry": "photo-video-tools",
+      "stage": "0-1",
+      "mode": "Standard",
+      "file": "case-photo-video-0to1.md"
+    },
+    {
+      "id": "case-graphics-drawing-0to1",
+      "industry": "graphics-drawing",
+      "stage": "0-1",
+      "mode": "Standard",
+      "file": "case-graphics-drawing-0to1.md"
+    },
+    {
+      "id": "case-anti-pattern-do-a-chatgpt",
+      "industry": "N/A",
+      "stage": "N/A",
+      "mode": "Standard",
+      "file": "case-anti-pattern-do-a-chatgpt.md"
+    },
+    {
+      "id": "case-real-prd-PLACEHOLDER",
+      "industry": "TBD",
+      "stage": "TBD",
+      "mode": "TBD",
+      "file": "case-real-prd-PLACEHOLDER.md"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "section": "data-card",
+  "parentPlaceholder": "{{parentId}}",
+  "operations": [
+    "data=I(\"{{parentId}}\",{type:\"frame\",name:\"Data Card\",layout:\"vertical\",gap:10,padding:18,width:\"fill_container\",cornerRadius:24,fill:\"$color.surface.card\",strokeColor:\"$color.border.subtle\",strokeThickness:1})",
+    "label=I(data,{type:\"text\",content:\"{{label}}\",fontSize:13,textColor:\"$color.text.secondary\"})",
+    "value=I(data,{type:\"text\",content:\"{{value}}\",fontSize:32,fontWeight:\"semibold\",textColor:\"$color.text.primary\"})",
+    "trend=I(data,{type:\"text\",content:\"{{trend}}\",fontSize:14,textColor:\"$color.semantic.positive\"})",
+    "progress=I(data,{type:\"frame\",name:\"Progress Placeholder\",height:8,width:\"fill_container\",cornerRadius:999,fill:\"$color.surface.subtle\"})",
+    "bar=I(progress,{type:\"frame\",height:8,width:\"{{progressWidth}}\",cornerRadius:999,fill:\"$color.action.primary\"})"
+  ]
+}

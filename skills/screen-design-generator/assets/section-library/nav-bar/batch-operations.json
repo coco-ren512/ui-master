@@ -1,0 +1,12 @@
+{
+  "section": "nav-bar",
+  "parentPlaceholder": "{{parentId}}",
+  "operations": [
+    "nav=I(\"{{parentId}}\",{type:\"frame\",name:\"Top Nav\",layout:\"horizontal\",gap:12,padding:0,width:\"fill_container\",height:44,fill:\"$color.surface.app\"})",
+    "left=I(nav,{type:\"frame\",layout:\"vertical\",gap:2,width:\"fill_container\"})",
+    "date=I(left,{type:\"text\",content:\"{{date}}\",fontSize:12,textColor:\"$color.text.secondary\"})",
+    "name=I(left,{type:\"text\",content:\"{{userLabel}}\",fontSize:18,fontWeight:\"semibold\",textColor:\"$color.text.primary\"})",
+    "action=I(nav,{type:\"frame\",name:\"Icon Button\",width:36,height:36,cornerRadius:18,fill:\"$color.surface.elevated\"})",
+    "icon=I(action,{type:\"text\",content:\"{{iconLabel}}\",fontSize:14,textColor:\"$color.text.secondary\"})"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "patterns": [
+    {
+      "id": "do-a-chatgpt",
+      "name": "做一个 ChatGPT",
+      "level": "L3",
+      "affects-hard-gate": "yes",
+      "description": "引用 ChatGPT 作为产品本体，但没有差异化定位、用户或场景。"
+    },
+    {
+      "id": "do-a-douyin",
+      "name": "做一个抖音",
+      "level": "L3",
+      "affects-hard-gate": "yes",
+      "description": "引用短视频/内容流标杆，但没有具体使用场景。"
+    },
+    {
+      "id": "vague-everyone-user",
+      "name": "目标用户是所有人",
+      "level": "L3",
+      "affects-hard-gate": "yes",
+      "description": "目标用户过宽，无法支撑后续设计判断。"
+    },
+    {
+      "id": "solution-without-problem",
+      "name": "解决方案先于问题",
+      "level": "L2",
+      "affects-hard-gate": "conditional",
+      "description": "先列功能或技术方案，问题和场景不足。"
+    },
+    {
+      "id": "feature-bag-no-focus",
+      "name": "功能罗列无焦点",
+      "level": "L2",
+      "affects-hard-gate": "conditional",
+      "description": "功能过多且无优先级，影响任务和流程收敛。"
+    }
+  ]
+}

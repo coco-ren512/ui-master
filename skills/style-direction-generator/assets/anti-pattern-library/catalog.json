@@ -1,0 +1,42 @@
+{
+  "version": "0.1.0",
+  "purpose": "Negative style references used to prevent common style-selection failures.",
+  "patterns": [
+    {
+      "slug": "over-corporate-saas",
+      "title": "Over Corporate SaaS",
+      "risk": "Makes young consumer mobile products feel like B2B admin tools.",
+      "card": "patterns/over-corporate-saas.md"
+    },
+    {
+      "slug": "clinical-gray-for-youth",
+      "title": "Clinical Gray for Youth",
+      "risk": "Turns social, learning, or wellness products into medical compliance surfaces.",
+      "card": "patterns/clinical-gray-for-youth.md"
+    },
+    {
+      "slug": "childish-gamification",
+      "title": "Childish Gamification",
+      "risk": "Uses rewards, mascots, or stickers in a way that feels too young or unserious.",
+      "card": "patterns/childish-gamification.md"
+    },
+    {
+      "slug": "ai-gloss-template",
+      "title": "AI Gloss Template",
+      "risk": "Looks like generic AI-generated UI: shiny gradients, vague sparkles, and no product specificity.",
+      "card": "patterns/ai-gloss-template.md"
+    },
+    {
+      "slug": "pinterest-collage-chaos",
+      "title": "Pinterest Collage Chaos",
+      "risk": "Copies moodboard energy without usable hierarchy or interaction logic.",
+      "card": "patterns/pinterest-collage-chaos.md"
+    },
+    {
+      "slug": "low-contrast-pastel",
+      "title": "Low Contrast Pastel",
+      "risk": "Feels soft but fails readability, accessibility, and action clarity.",
+      "card": "patterns/low-contrast-pastel.md"
+    }
+  ]
+}

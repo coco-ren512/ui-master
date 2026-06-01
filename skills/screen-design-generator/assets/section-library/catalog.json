@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "mvpPageType": "home",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "Hero",
+      "pageTypes": ["home"],
+      "dependsOn": ["Card", "Metric", "Progress", "Badge"],
+      "tokens": ["color.surface.hero", "color.text.primary", "spacing.section", "radius.card.lg"]
+    },
+    {
+      "id": "card-grid",
+      "name": "Card Grid",
+      "pageTypes": ["home"],
+      "dependsOn": ["Card", "Icon", "Chip"],
+      "tokens": ["color.surface.card", "color.border.subtle", "spacing.grid", "radius.card.md"]
+    },
+    {
+      "id": "data-card",
+      "name": "Data Card",
+      "pageTypes": ["home"],
+      "dependsOn": ["Data Card", "Progress", "Trend", "Badge"],
+      "tokens": ["color.surface.card", "color.text.primary", "color.semantic.positive", "radius.card.lg"]
+    },
+    {
+      "id": "cta-block",
+      "name": "CTA Block",
+      "pageTypes": ["home"],
+      "dependsOn": ["Button", "Card", "Helper Text"],
+      "tokens": ["color.action.primary", "color.text.onAction", "spacing.inline", "radius.control"]
+    },
+    {
+      "id": "nav-bar",
+      "name": "Top Navigation Bar",
+      "pageTypes": ["home"],
+      "dependsOn": ["Navigation Bar", "Icon Button", "Avatar"],
+      "tokens": ["color.surface.app", "color.text.primary", "spacing.page", "radius.control"]
+    },
+    {
+      "id": "tab-bar",
+      "name": "Bottom Tab Bar",
+      "pageTypes": ["home"],
+      "dependsOn": ["Tab Bar", "Icon", "Label"],
+      "tokens": ["color.surface.elevated", "color.text.secondary", "color.action.primary", "radius.card.lg"]
+    },
+    {
+      "id": "empty-state",
+      "name": "Empty State",
+      "pageTypes": ["home"],
+      "dependsOn": ["Empty State", "Button", "Illustration Placeholder"],
+      "tokens": ["color.surface.card", "color.text.secondary", "spacing.section", "radius.card.lg"]
+    }
+  ]
+}

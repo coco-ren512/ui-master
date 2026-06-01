@@ -1,0 +1,213 @@
+:root {
+  /* Canvas */
+  --cc-screen-w: 390px;
+  --cc-screen-h: 844px;
+  --cc-screen-w-legacy: 375px;
+  --cc-screen-h-legacy: 667px;
+
+  /* Typography */
+  --cc-font: Figtree, Poppins, -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Arial, sans-serif;
+  --cc-font-strong: Poppins, Figtree, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --cc-font-system: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Arial, sans-serif;
+
+  --cc-type-onboarding-title-size: 26px;
+  --cc-type-onboarding-title-line: 32px;
+  --cc-type-app-title-size: 28px;
+  --cc-type-app-title-line: 34px;
+  --cc-type-nav-title-size: 22px;
+  --cc-type-nav-title-line: 27px;
+  --cc-type-section-size: 17px;
+  --cc-type-section-line: 22px;
+  --cc-type-card-title-size: 19px;
+  --cc-type-card-title-line: 24px;
+  --cc-type-list-title-size: 17px;
+  --cc-type-list-title-line: 22px;
+  --cc-type-body-size: 16px;
+  --cc-type-body-line: 20px;
+  --cc-type-support-size: 17px;
+  --cc-type-support-line: 21px;
+  --cc-type-meta-size: 14px;
+  --cc-type-meta-line: 18px;
+  --cc-type-tab-size: 12px;
+  --cc-type-tab-line: 16px;
+  --cc-type-chip-size: 12px;
+  --cc-type-chip-line: 16px;
+  --cc-type-search-size: 16px;
+  --cc-type-search-line: 20px;
+  --cc-type-search-tab-size: 15px;
+  --cc-type-search-tab-line: 20px;
+  --cc-type-search-row-title-size: 17px;
+  --cc-type-search-row-title-line: 22px;
+  --cc-type-search-row-meta-size: 14px;
+  --cc-type-search-row-meta-line: 18px;
+  --cc-type-data-size: 22px;
+  --cc-type-data-line: 28px;
+  --cc-type-price-size: 22px;
+  --cc-type-price-line: 28px;
+  --cc-type-metric-label-size: 13px;
+  --cc-type-metric-label-line: 16px;
+  --cc-type-progress-value-size: 14px;
+  --cc-type-progress-value-line: 18px;
+  --cc-type-disclaimer-size: 12px;
+  --cc-type-disclaimer-line: 16px;
+  --cc-type-cta-size: 17px;
+  --cc-type-metric-size: 54px;
+  --cc-type-metric-line: 81px;
+
+  --cc-weight-regular: 400;
+  --cc-weight-medium: 500;
+  --cc-weight-semibold: 600;
+  --cc-weight-bold: 700;
+  --cc-weight-extrabold: 800;
+  --cc-weight-black: 900;
+
+  /* Core palette */
+  --cc-green: #05b100;
+  --cc-green-bright: #0bdf05;
+  --cc-green-soft: #e7f8e3;
+  --cc-green-track: #ccefc9;
+  --cc-dark: #253241;
+  --cc-orange: #ff7109;
+  --cc-yellow: #ffba00;
+  --cc-blue: #5bb9ec;
+  --cc-coral: #ff8e72;
+  --cc-red: #ff5b4f;
+
+  /* Backgrounds and surfaces */
+  --cc-bg: #ffffff;
+  --cc-bg-app: #f2fbf5;
+  --cc-surface: #ffffff;
+  --cc-surface-soft: #fafafa;
+  --cc-surface-muted: #f5f5f5;
+  --cc-choice-bg: #fafafa;
+  --cc-option-list-bg: #fafafa;
+  --cc-overlay: rgba(0, 0, 0, 0.74);
+
+  /* Soft semantic backgrounds */
+  --cc-green-soft-2: #d7f8d7;
+  --cc-orange-soft: #fff0de;
+  --cc-yellow-soft: #fff4dd;
+  --cc-blue-soft: #e2f3fc;
+  --cc-red-soft: #ffe7e4;
+  --cc-cream: #fff2d8;
+
+  /* Text */
+  --cc-text-primary: #333333;
+  --cc-text-secondary: #777777;
+  --cc-text-muted: #9a9a9a;
+  --cc-text-disabled: #c9c9c9;
+  --cc-text-link: #8f8f8f;
+  --cc-text-inverse: #ffffff;
+
+  /* Border */
+  --cc-border: rgba(0, 0, 0, 0.1);
+  --cc-border-soft: rgba(0, 0, 0, 0.08);
+  --cc-border-card: #dddddd;
+  --cc-border-option-list: #ececec;
+  --cc-border-strong: #253241;
+
+  /* Icons */
+  --cc-icon-active: #05b100;
+  --cc-icon-muted: #c9c9c9;
+  --cc-icon-dark: #253241;
+  --cc-icon-white: #ffffff;
+  --cc-icon-warning: #ffba00;
+  --cc-icon-danger: #ff5b4f;
+
+  /* Buttons */
+  --cc-button-primary-bg: #253241;
+  --cc-button-primary-text: #ffffff;
+  --cc-button-log-bg: #05b100;
+  --cc-button-log-text: #ffffff;
+  --cc-button-circle-bg: #e7f8e3;
+  --cc-button-circle-text: #05b100;
+  --cc-button-danger-bg: #ff5b4f;
+  --cc-button-danger-text: #ffffff;
+
+  /* Macro colors */
+  --cc-macro-protein: #5bb9ec;
+  --cc-macro-carbs: #ffc25a;
+  --cc-macro-fat: #ff5b4f;
+  --cc-macro-fiber: #05b100;
+
+  /* Spacing */
+  --cc-space-2: 2px;
+  --cc-space-4: 4px;
+  --cc-space-8: 8px;
+  --cc-space-9: 9px;
+  --cc-space-12: 12px;
+  --cc-space-14: 14px;
+  --cc-space-16: 16px;
+  --cc-space-18: 18px;
+  --cc-space-20: 20px;
+  --cc-space-22: 22px;
+  --cc-space-24: 24px;
+  --cc-space-25: 25px;
+  --cc-space-28: 28px;
+  --cc-space-30: 30px;
+  --cc-space-32: 32px;
+  --cc-space-36: 36px;
+  --cc-space-44: 44px;
+  --cc-space-48: 48px;
+  --cc-space-60: 60px;
+
+  --cc-inset: 24px;
+  --cc-inset-search: 18px;
+  --cc-inset-cta: 25px;
+
+  /* Grid */
+  --cc-grid-columns: 4;
+  --cc-grid-margin: 24px;
+  --cc-grid-gutter: 14px;
+  --cc-grid-column: 75px;
+  --cc-grid-content-width: 342px;
+  --cc-grid-baseline: 8px;
+  --cc-grid-margin-legacy: 20px;
+  --cc-grid-gutter-legacy: 12px;
+  --cc-grid-column-legacy: 75px;
+  --cc-grid-content-width-legacy: 335px;
+
+  /* Component sizes */
+  --cc-status-h: 47px;
+  --cc-nav-y: 63px;
+  --cc-back-size: 22px;
+  --cc-progress-w: 132px;
+  --cc-progress-h: 4px;
+  --cc-choice-w: 342px;
+  --cc-choice-min-h: 76px;
+  --cc-cta-w: 340px;
+  --cc-cta-h: 62px;
+  --cc-tabbar-h: 92px;
+  --cc-home-indicator-w: 140px;
+  --cc-home-indicator-h: 5px;
+
+  /* Radius */
+  --cc-radius-2: 2px;
+  --cc-radius-8: 8px;
+  --cc-radius-9: 9px;
+  --cc-radius-10: 10px;
+  --cc-radius-11: 11px;
+  --cc-radius-18: 18px;
+  --cc-radius-22: 22px;
+  --cc-radius-24: 24px;
+  --cc-radius-28: 28px;
+  --cc-radius-30: 30px;
+  --cc-radius-31: 31px;
+  --cc-radius-pill: 999px;
+
+  --cc-radius-cta: 31px;
+  --cc-radius-choice: 18px;
+  --cc-radius-thumbnail: 9px;
+  --cc-radius-meal-thumb: 10px;
+  --cc-radius-search-tile: 11px;
+  --cc-radius-card: 18px;
+  --cc-radius-sheet: 22px;
+  --cc-radius-card-lg: 24px;
+  --cc-radius-inner: 28px;
+
+  /* Shadows */
+  --cc-shadow-cta: 0 4px 8px rgba(37, 50, 65, 0.25);
+  --cc-shadow-card: 0 4px 14px rgba(37, 50, 65, 0.08);
+  --cc-shadow-card-strong: 0 6px 18px rgba(37, 50, 65, 0.14);
+  --cc-shadow-danger: 0 4px 10px rgba(255, 91, 79, 0.16);
+}

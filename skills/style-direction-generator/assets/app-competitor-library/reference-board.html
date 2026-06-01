@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Competitor Reference Board</title>
+  <style>
+    :root {
+      --bg: #f7f4ee;
+      --ink: #1f2428;
+      --muted: #687079;
+      --line: #d9d2c6;
+      --panel: #fffdf8;
+      --accent: #6554d9;
+      --mint: #3aa879;
+      --blue: #2c78c4;
+      --rose: #c75f7a;
+      --amber: #c88422;
+      --radius: 8px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .shell {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+    }
+
+    aside {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      border-right: 1px solid var(--line);
+      padding: 24px 20px;
+      background: #f0ebe2;
+      overflow: auto;
+    }
+
+    main {
+      padding: 28px;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 22px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      font-size: 18px;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 15px;
+      line-height: 1.3;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+      margin-top: 10px;
+    }
+
+    .controls {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .control-label {
+      color: #535b63;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    input,
+    select {
+      width: 100%;
+      height: 40px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 0 12px;
+      background: var(--panel);
+      color: var(--ink);
+      font: inherit;
+    }
+
+    .source-list {
+      display: grid;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .source-list a {
+      display: block;
+      color: var(--accent);
+      font-size: 13px;
+      line-height: 1.4;
+      text-decoration: none;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .count {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .direction-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(150px, 1fr));
+      gap: 12px;
+    }
+
+    .direction {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+      background: var(--panel);
+      min-height: 150px;
+    }
+
+    .direction .rail {
+      width: 100%;
+      height: 6px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+      background: var(--accent);
+    }
+
+    .direction:nth-child(2) .rail {
+      background: var(--mint);
+    }
+
+    .direction:nth-child(3) .rail {
+      background: var(--blue);
+    }
+
+    .direction:nth-child(4) .rail {
+      background: var(--rose);
+    }
+
+    .direction:nth-child(5) .rail {
+      background: var(--amber);
+    }
+
+    .direction p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+      margin-top: 8px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      display: grid;
+      gap: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px;
+      background: var(--panel);
+      min-height: 260px;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mark {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgba(31, 36, 40, .12);
+      border-radius: 10px;
+      background: #efe8ff;
+      color: var(--accent);
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .card[data-tone~="everyday-coach"] .mark {
+      background: #e4f6ed;
+      color: #237a57;
+    }
+
+    .card[data-tone~="data-rich-progress"] .mark {
+      background: #e3f0ff;
+      color: #1f69b0;
+    }
+
+    .card[data-tone~="playful-wellness"] .mark {
+      background: #ffe8ef;
+      color: #ae4967;
+    }
+
+    .card[data-tone~="premium-performance"] .mark {
+      background: #efece6;
+      color: #4a4d50;
+    }
+
+    .category {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      max-width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 5px 8px;
+      color: #4f5963;
+      background: #f8f4ec;
+      font-size: 11px;
+      line-height: 1.1;
+      overflow-wrap: anywhere;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .links span {
+      color: #585f68;
+      font-size: 12px;
+    }
+
+    @media (max-width: 1100px) {
+      .direction-grid,
+      .grid {
+        grid-template-columns: repeat(2, minmax(220px, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      .shell {
+        display: block;
+      }
+
+      aside {
+        position: relative;
+        height: auto;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      .meta-strip {
+        display: grid;
+        justify-content: start;
+        gap: 4px;
+      }
+
+      .direction-grid,
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <h1>App Competitor Reference Board</h1>
+      <p class="sub">内置竞品资产库，用来做 App 视觉方向、交互参考和资产风格判断。这里只保存分析结构，不保存第三方商业截图。</p>
+
+      <div class="controls">
+        <label>
+          <span class="control-label">搜索</span>
+          <input id="search" type="search" placeholder="App、分类、风格标签">
+        </label>
+        <label>
+          <span class="control-label">产品分类</span>
+          <select id="category">
+            <option value="">全部分类</option>
+            <option>Health Platform</option>
+            <option>Nutrition Tracker</option>
+            <option>Fitness / Performance</option>
+            <option>Habit / Coaching</option>
+            <option>Mental Wellness</option>
+          </select>
+        </label>
+        <label>
+          <span class="control-label">风格方向</span>
+          <select id="tone">
+            <option value="">全部方向</option>
+            <option>clinical-trust</option>
+            <option>everyday-coach</option>
+            <option>data-rich-progress</option>
+            <option>playful-wellness</option>
+            <option>premium-performance</option>
+            <option>calm-editorial</option>
+            <option>community-energy</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="source-list">
+        <span class="control-label">参考来源</span>
+        <a href="https://pageflows.com/ios/">Pageflows iOS</a>
+        <a href="https://mobbin.com/discover/apps/ios/latest">Mobbin iOS latest</a>
+        <a href="https://refero.design/apps/search?app_id[id][]=239">Refero app search</a>
+        <a href="https://www.qimai.cn/">Qimai rankings</a>
+      </div>
+    </aside>
+
+    <main>
+      <div class="section">
+        <div class="meta-strip">
+          <h2>Style Direction Presets</h2>
+          <span class="count">5 reusable directions</span>
+        </div>
+        <div class="direction-grid">
+          <article class="direction">
+            <div class="rail"></div>
+            <h3>Clinical Trust</h3>
+            <p>医疗、隐私、健康数据优先。中性底色、明确标签、克制语气。</p>
+          </article>
+          <article class="direction">
+            <div class="rail"></div>
+            <h3>Everyday Coach</h3>
+            <p>适合日常记录和习惯养成。温和但不拖慢操作。</p>
+          </article>
+          <article class="direction">
+            <div class="rail"></div>
+            <h3>Data-rich Progress</h3>
+            <p>指标、目标、趋势和解释并重。数值层级必须清楚。</p>
+          </article>
+          <article class="direction">
+            <div class="rail"></div>
+            <h3>Playful Wellness</h3>
+            <p>轻量健康、低风险引导、友好空状态和成就反馈。</p>
+          </article>
+          <article class="direction">
+            <div class="rail"></div>
+            <h3>Premium Performance</h3>
+            <p>面向高阶用户、运动表现和高级订阅分析。</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="meta-strip">
+          <h2>Built-in App References</h2>
+          <span class="count" id="count">18 apps</span>
+        </div>
+        <div class="grid" id="grid">
+          <!-- APP_CARDS_START -->
+          <article class="card" data-category="Health Platform" data-tone="clinical-trust utility-first data-rich-progress">
+            <div class="card-top"><div><h3>Apple Health</h3><p class="category">Health Platform</p></div><div class="mark">AH</div></div>
+            <div class="chips"><span class="chip">clinical-trust</span><span class="chip">utility-first</span><span class="chip">data-rich-progress</span></div>
+            <p class="note">适合参考健康数据层级、隐私感、趋势解释和系统级可信界面。</p>
+            <div class="links"><span>Home / Today</span><span>Analytics</span><span>Detail</span></div>
+          </article>
+
+          <article class="card" data-category="Nutrition Tracker" data-tone="everyday-coach data-rich-progress utility-first">
+            <div class="card-top"><div><h3>MyFitnessPal</h3><p class="category">Nutrition Tracker</p></div><div class="mark">MF</div></div>
+            <div class="chips"><span class="chip">everyday-coach</span><span class="chip">data-rich-progress</span><span class="chip">utility-first</span></div>
+            <p class="note">适合参考食物搜索、快速记录、宏量营养素和会员功能引导。</p>
+            <div class="links"><span>Search</span><span>Log</span><span>Paywall</span></div>
+          </article>
+
+          <article class="card" data-category="Nutrition Tracker" data-tone="playful-wellness everyday-coach">
+            <div class="card-top"><div><h3>Lose It!</h3><p class="category">Nutrition Tracker</p></div><div class="mark">LI</div></div>
+            <div class="chips"><span class="chip">playful-wellness</span><span class="chip">everyday-coach</span></div>
+            <p class="note">适合参考减重目标、轻量激励、成就反馈和友好的日常记录体验。</p>
+            <div class="links"><span>Onboarding</span><span>Logging</span><span>Badges</span></div>
+          </article>
+
+          <article class="card" data-category="Nutrition Tracker" data-tone="calm-editorial everyday-coach playful-wellness">
+            <div class="card-top"><div><h3>Lifesum</h3><p class="category">Nutrition Tracker</p></div><div class="mark">LS</div></div>
+            <div class="chips"><span class="chip">calm-editorial</span><span class="chip">everyday-coach</span><span class="chip">playful-wellness</span></div>
+            <p class="note">适合参考生活方式营养、计划推荐、内容和记录之间的平衡。</p>
+            <div class="links"><span>Plans</span><span>Content</span><span>Food score</span></div>
+          </article>
+
+          <article class="card" data-category="Nutrition Tracker" data-tone="data-rich-progress utility-first">
+            <div class="card-top"><div><h3>Cronometer</h3><p class="category">Nutrition Tracker</p></div><div class="mark">CR</div></div>
+            <div class="chips"><span class="chip">data-rich-progress</span><span class="chip">utility-first</span></div>
+            <p class="note">适合参考高密度营养数据、微量元素、图表详情和精准输入。</p>
+            <div class="links"><span>Data form</span><span>Charts</span><span>Reports</span></div>
+          </article>
+
+          <article class="card" data-category="Habit / Coaching" data-tone="everyday-coach calm-editorial">
+            <div class="card-top"><div><h3>Noom</h3><p class="category">Habit / Coaching</p></div><div class="mark">NO</div></div>
+            <div class="chips"><span class="chip">everyday-coach</span><span class="chip">calm-editorial</span></div>
+            <p class="note">适合参考行为改变、课程内容、教练感和日常任务结构。</p>
+            <div class="links"><span>Coaching</span><span>Lessons</span><span>Tasks</span></div>
+          </article>
+
+          <article class="card" data-category="Fitness / Performance" data-tone="data-rich-progress everyday-coach">
+            <div class="card-top"><div><h3>Fitbit</h3><p class="category">Fitness / Performance</p></div><div class="mark">FB</div></div>
+            <div class="chips"><span class="chip">data-rich-progress</span><span class="chip">everyday-coach</span></div>
+            <p class="note">适合参考多指标今日页、睡眠/活动趋势、徽章和设备数据引导。</p>
+            <div class="links"><span>Today</span><span>Metrics</span><span>Badges</span></div>
+          </article>
+
+          <article class="card" data-category="Fitness / Performance" data-tone="premium-performance data-rich-progress">
+            <div class="card-top"><div><h3>WHOOP</h3><p class="category">Fitness / Performance</p></div><div class="mark">WO</div></div>
+            <div class="chips"><span class="chip">premium-performance</span><span class="chip">data-rich-progress</span></div>
+            <p class="note">适合参考恢复、压力、准备度等高级分数和会员型高级分析。</p>
+            <div class="links"><span>Scores</span><span>Insights</span><span>Reports</span></div>
+          </article>
+
+          <article class="card" data-category="Fitness / Performance" data-tone="community-energy data-rich-progress">
+            <div class="card-top"><div><h3>Strava</h3><p class="category">Fitness / Performance</p></div><div class="mark">ST</div></div>
+            <div class="chips"><span class="chip">community-energy</span><span class="chip">data-rich-progress</span></div>
+            <p class="note">适合参考运动记录详情、社交反馈、挑战和个人进步循环。</p>
+            <div class="links"><span>Feed</span><span>Activity</span><span>Community</span></div>
+          </article>
+
+          <article class="card" data-category="Mental Wellness" data-tone="playful-wellness calm-editorial">
+            <div class="card-top"><div><h3>Headspace</h3><p class="category">Mental Wellness</p></div><div class="mark">HS</div></div>
+            <div class="chips"><span class="chip">playful-wellness</span><span class="chip">calm-editorial</span></div>
+            <p class="note">适合参考友好插图、内容卡片、冥想/睡眠内容和低压引导。</p>
+            <div class="links"><span>Discover</span><span>Player</span><span>Streaks</span></div>
+          </article>
+
+          <article class="card" data-category="Mental Wellness" data-tone="calm-editorial premium-performance">
+            <div class="card-top"><div><h3>Calm</h3><p class="category">Mental Wellness</p></div><div class="mark">CA</div></div>
+            <div class="chips"><span class="chip">calm-editorial</span><span class="chip">premium-performance</span></div>
+            <p class="note">适合参考安静媒体内容、睡眠场景、订阅内容和情绪化表面。</p>
+            <div class="links"><span>Browse</span><span>Audio</span><span>Paywall</span></div>
+          </article>
+
+          <article class="card" data-category="Health Platform" data-tone="everyday-coach clinical-trust calm-editorial">
+            <div class="card-top"><div><h3>Flo</h3><p class="category">Health Platform</p></div><div class="mark">FL</div></div>
+            <div class="chips"><span class="chip">everyday-coach</span><span class="chip">clinical-trust</span><span class="chip">calm-editorial</span></div>
+            <p class="note">适合参考敏感健康数据、周期日历、症状记录和隐私感内容结构。</p>
+            <div class="links"><span>Calendar</span><span>Symptoms</span><span>Insights</span></div>
+          </article>
+
+          <article class="card" data-category="Fitness / Performance" data-tone="premium-performance calm-editorial data-rich-progress">
+            <div class="card-top"><div><h3>Oura</h3><p class="category">Fitness / Performance</p></div><div class="mark">OU</div></div>
+            <div class="chips"><span class="chip">premium-performance</span><span class="chip">calm-editorial</span><span class="chip">data-rich-progress</span></div>
+            <p class="note">美区/欧美可穿戴睡眠、恢复和准备度分析参考。</p>
+            <div class="links"><span>Onboarding / Device setup</span><span>Dashboard summary</span><span>Sleep / Readiness detail</span></div>
+          </article>
+
+          <article class="card" data-category="Fitness / Performance" data-tone="premium-performance community-energy">
+            <div class="card-top"><div><h3>Peloton</h3><p class="category">Fitness / Performance</p></div><div class="mark">PE</div></div>
+            <div class="chips"><span class="chip">premium-performance</span><span class="chip">community-energy</span></div>
+            <p class="note">美区/欧美健身内容、课程订阅和社区动机参考。</p>
+            <div class="links"><span>Discover / Course</span><span>Class detail</span><span>Workout player</span></div>
+          </article>
+
+          <article class="card" data-category="Fitness / Performance" data-tone="premium-performance editorial-athletic">
+            <div class="card-top"><div><h3>Nike Training Club</h3><p class="category">Fitness / Performance</p></div><div class="mark">NT</div></div>
+            <div class="chips"><span class="chip">premium-performance</span><span class="chip">editorial-athletic</span></div>
+            <p class="note">欧美运动训练、计划和品牌化课程体验参考。</p>
+            <div class="links"><span>Onboarding</span><span>Discover / Workout</span><span>Program detail</span></div>
+          </article>
+
+          <article class="card" data-category="Nutrition Tracker" data-tone="everyday-coach clinical-trust calm-editorial">
+            <div class="card-top"><div><h3>WW</h3><p class="category">Nutrition Tracker</p></div><div class="mark">WW</div></div>
+            <div class="chips"><span class="chip">everyday-coach</span><span class="chip">clinical-trust</span><span class="chip">calm-editorial</span></div>
+            <p class="note">美区/欧美体重管理、饮食记录和会员教练参考。</p>
+            <div class="links"><span>Onboarding / Goal setup</span><span>Food search</span><span>Log / Track</span></div>
+          </article>
+
+          <article class="card" data-category="Mental Wellness" data-tone="clinical-trust calm-editorial everyday-coach">
+            <div class="card-top"><div><h3>Talkspace</h3><p class="category">Mental Wellness</p></div><div class="mark">TA</div></div>
+            <div class="chips"><span class="chip">clinical-trust</span><span class="chip">calm-editorial</span><span class="chip">everyday-coach</span></div>
+            <p class="note">美区/欧美在线心理咨询、匹配和私密沟通参考。</p>
+            <div class="links"><span>Onboarding / Assessment</span><span>Provider matching</span><span>Messaging / Session</span></div>
+          </article>
+
+          <article class="card" data-category="Medical / Clinical" data-tone="clinical-trust utility-first marketplace-clear">
+            <div class="card-top"><div><h3>Zocdoc</h3><p class="category">Medical / Clinical</p></div><div class="mark">ZO</div></div>
+            <div class="chips"><span class="chip">clinical-trust</span><span class="chip">utility-first</span><span class="chip">marketplace-clear</span></div>
+            <p class="note">美区医疗服务搜索、医生卡片和预约流程参考。</p>
+            <div class="links"><span>Search / Specialty</span><span>Provider result list</span><span>Provider detail</span></div>
+          </article>
+          <!-- APP_CARDS_END -->
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const search = document.querySelector("#search");
+    const category = document.querySelector("#category");
+    const tone = document.querySelector("#tone");
+    const cards = Array.from(document.querySelectorAll(".card"));
+    const count = document.querySelector("#count");
+
+    function applyFilters() {
+      const query = search.value.trim().toLowerCase();
+      const selectedCategory = category.value;
+      const selectedTone = tone.value;
+      let visible = 0;
+
+      cards.forEach((card) => {
+        const text = card.textContent.toLowerCase();
+        const categoryMatch = !selectedCategory || card.dataset.category === selectedCategory;
+        const toneMatch = !selectedTone || card.dataset.tone.includes(selectedTone);
+        const queryMatch = !query || text.includes(query);
+        const show = categoryMatch && toneMatch && queryMatch;
+        card.style.display = show ? "grid" : "none";
+        if (show) visible += 1;
+      });
+
+      count.textContent = `${visible} apps`;
+    }
+
+    search.addEventListener("input", applyFilters);
+    category.addEventListener("change", applyFilters);
+    tone.addEventListener("change", applyFilters);
+  </script>
+</body>
+</html>

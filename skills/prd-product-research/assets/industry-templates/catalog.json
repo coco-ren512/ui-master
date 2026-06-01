@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "market_bias": "overseas-ios",
+  "templates": [
+    {
+      "id": "health-wellness",
+      "name": "健康/医疗/Wellness",
+      "file": "health-wellness.md",
+      "red_card_if_trust_missing": true
+    },
+    {
+      "id": "fintech-payments",
+      "name": "金融/支付",
+      "file": "fintech-payments.md",
+      "red_card_if_trust_missing": true
+    },
+    {
+      "id": "ai-productivity",
+      "name": "AI 工具/生产力",
+      "file": "ai-productivity.md",
+      "red_card_if_trust_missing": true
+    },
+    {
+      "id": "social-community",
+      "name": "社交/社区",
+      "file": "social-community.md",
+      "red_card_if_trust_missing": "conditional-minors-or-anonymous-ugc"
+    },
+    {
+      "id": "efficiency-saas",
+      "name": "效率工具/SaaS",
+      "file": "efficiency-saas.md",
+      "red_card_if_trust_missing": false
+    },
+    {
+      "id": "photo-video-tools",
+      "name": "摄影摄像工具",
+      "file": "photo-video-tools.md",
+      "red_card_if_trust_missing": false
+    },
+    {
+      "id": "graphics-drawing",
+      "name": "图形/绘画工具",
+      "file": "graphics-drawing.md",
+      "red_card_if_trust_missing": false
+    }
+  ]
+}

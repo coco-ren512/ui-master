@@ -1,0 +1,557 @@
+{
+  "project": {
+    "name": "CaloCare（26_1月后需求）",
+    "lanhuProjectId": "41232a41-3c37-4918-a7bf-63a433a65b47",
+    "baseCanvas": {
+      "width": 390,
+      "height": 844
+    },
+    "legacyCanvas": {
+      "width": 375,
+      "height": 667
+    }
+  },
+  "colors": {
+    "primary": {
+      "green": "#05B100",
+      "greenBright": "#0BDF05",
+      "darkNavy": "#253241",
+      "textPrimary": "#333333"
+    },
+    "secondary": {
+      "orange": "#FF7109",
+      "yellow": "#FFBA00",
+      "blue": "#5BB9EC",
+      "coral": "#FF8E72",
+      "red": "#FF5B4F",
+      "cream": "#FFF2D8"
+    },
+    "background": {
+      "onboarding": "#FFFFFF",
+      "app": "#F2FBF5",
+      "surface": "#FFFFFF",
+      "surfaceSoft": "#FAFAFA",
+      "surfaceMuted": "#F5F5F5",
+      "choice": "#FAFAFA",
+      "optionList": "#FAFAFA",
+      "overlay": "rgba(0,0,0,0.74)"
+    },
+    "soft": {
+      "green": "#E7F8E3",
+      "green2": "#D7F8D7",
+      "orange": "#FFF0DE",
+      "yellow": "#FFF4DD",
+      "blue": "#E2F3FC",
+      "red": "#FFE7E4"
+    },
+    "text": {
+      "primary": "#333333",
+      "secondary": "#777777",
+      "muted": "#9A9A9A",
+      "disabled": "#C9C9C9",
+      "link": "#8F8F8F",
+      "inverse": "#FFFFFF"
+    },
+    "border": {
+      "default": "rgba(0,0,0,0.10)",
+      "soft": "rgba(0,0,0,0.08)",
+      "card": "#DDDDDD",
+      "optionList": "#ECECEC",
+      "strong": "#253241"
+    },
+    "status": {
+      "success": "#05B100",
+      "successSoft": "#E7F8E3",
+      "warning": "#FFBA00",
+      "danger": "#FF5B4F",
+      "info": "#5BB9EC",
+      "disabled": "#C9C9C9"
+    },
+    "icon": {
+      "active": "#05B100",
+      "muted": "#C9C9C9",
+      "dark": "#253241",
+      "white": "#FFFFFF",
+      "warning": "#FFBA00",
+      "danger": "#FF5B4F"
+    },
+    "button": {
+      "primaryBg": "#253241",
+      "primaryText": "#FFFFFF",
+      "logBg": "#05B100",
+      "logText": "#FFFFFF",
+      "circleBg": "#E7F8E3",
+      "circleText": "#05B100",
+      "dangerBg": "#FF5B4F",
+      "dangerText": "#FFFFFF"
+    },
+    "macro": {
+      "protein": "#5BB9EC",
+      "carbs": "#FFC25A",
+      "fat": "#FF5B4F",
+      "fiber": "#05B100"
+    }
+  },
+  "typography": {
+    "fontFamily": "Figtree, Poppins, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", Arial, sans-serif",
+    "fontFamilyStrong": "Poppins, Figtree, -apple-system, BlinkMacSystemFont, Arial, sans-serif",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "extrabold": 800,
+      "black": 900
+    },
+    "roles": {
+      "onboardingTitle": {
+        "fontSize": 26,
+        "lineHeight": 32,
+        "fontWeight": 700,
+        "usage": "Question pages, comparison page title"
+      },
+      "appTitle": {
+        "fontSize": 28,
+        "lineHeight": 34,
+        "fontWeight": 800,
+        "usage": "Today, Balanced, app page headings"
+      },
+      "navTitle": {
+        "fontSize": 22,
+        "lineHeight": 27,
+        "fontWeight": 700,
+        "usage": "Search and detail top titles"
+      },
+      "sectionTitle": {
+        "fontSize": 17,
+        "lineHeight": 22,
+        "fontWeight": 700,
+        "usage": "Food Intake, Suggested Meals"
+      },
+      "cardTitle": {
+        "fontSize": 19,
+        "lineHeight": 24,
+        "fontWeight": 700,
+        "usage": "Meal cards and plan cards"
+      },
+      "listTitle": {
+        "fontSize": 17,
+        "lineHeight": 22,
+        "fontWeight": 700,
+        "usage": "Food row titles"
+      },
+      "body": {
+        "fontSize": 16,
+        "lineHeight": 20,
+        "fontWeight": 500,
+        "usage": "Default labels"
+      },
+      "support": {
+        "fontSize": 17,
+        "lineHeight": 21,
+        "fontWeight": 500,
+        "usage": "Onboarding subtitles"
+      },
+      "meta": {
+        "fontSize": 14,
+        "lineHeight": 18,
+        "fontWeight": 500,
+        "usage": "Calories, serving size, tertiary text"
+      },
+      "tabLabel": {
+        "fontSize": 12,
+        "lineHeight": 16,
+        "fontWeight": 600,
+        "usage": "Bottom tab bar and segmented tabs"
+      },
+      "chipLabel": {
+        "fontSize": 12,
+        "lineHeight": 16,
+        "fontWeight": 600,
+        "usage": "Filter chips, status pills, tags"
+      },
+      "searchPlaceholder": {
+        "fontSize": 16,
+        "lineHeight": 20,
+        "fontWeight": 500,
+        "usage": "Search field placeholder text"
+      },
+      "searchTextTab": {
+        "fontSize": 15,
+        "lineHeight": 20,
+        "fontWeightActive": 800,
+        "fontWeightInactive": 600,
+        "usage": "Recent / My Meal / My Food / Favorites search tabs"
+      },
+      "searchRowTitle": {
+        "fontSize": 17,
+        "lineHeight": 22,
+        "fontWeight": 700,
+        "usage": "Search result food names"
+      },
+      "searchRowMeta": {
+        "fontSize": 14,
+        "lineHeight": 18,
+        "fontWeight": 500,
+        "usage": "Search result calories and serving text"
+      },
+      "dataValue": {
+        "fontSize": 22,
+        "lineHeight": 28,
+        "fontWeight": 800,
+        "usage": "Calories, KPI numbers, and prices"
+      },
+      "price": {
+        "fontSize": 22,
+        "lineHeight": 28,
+        "fontWeight": 800,
+        "usage": "Subscription price and paywall headline values"
+      },
+      "metricLabel": {
+        "fontSize": 13,
+        "lineHeight": 16,
+        "fontWeight": 600,
+        "usage": "Card stat labels and compact dashboard labels"
+      },
+      "progressValue": {
+        "fontSize": 14,
+        "lineHeight": 18,
+        "fontWeight": 700,
+        "usage": "Goal/actual pairs and progress values"
+      },
+      "disclaimer": {
+        "fontSize": 12,
+        "lineHeight": 16,
+        "fontWeight": 400,
+        "usage": "Legal copy, footnotes, and policy text"
+      },
+      "cta": {
+        "fontSize": 17,
+        "lineHeight": 62,
+        "fontWeight": 600,
+        "usage": "Primary buttons"
+      },
+      "metric": {
+        "fontSize": 54,
+        "lineHeight": 81,
+        "fontWeight": 900,
+        "usage": "2X and large calorie metrics"
+      },
+      "emptyTitle": {
+        "fontSize": 26,
+        "lineHeight": 32,
+        "fontWeight": 700,
+        "usage": "Empty state headings"
+      }
+    }
+  },
+  "spacing": {
+    "screenInset": 24,
+    "ctaInset": 25,
+    "searchInset": 18,
+    "innerCardPadding": 20,
+    "titleToSubtitle": 18,
+    "choiceGap": 16,
+    "cardGap": 14,
+    "foodRowGap": 12,
+    "searchTileGap": 9,
+    "bottomSafeArea": 9,
+    "onboarding": {
+      "statusBarTop": 0,
+      "statusBarHeight": 47,
+      "navTop": 63,
+      "titleTop": 116,
+      "ctaBottom": 60,
+      "homeIndicatorBottom": 9
+    }
+  },
+  "grid": {
+    "baseline": 8,
+    "primaryMobile": {
+      "canvasWidth": 390,
+      "columns": 4,
+      "margin": 24,
+      "gutter": 14,
+      "columnWidth": 75,
+      "contentWidth": 342
+    },
+    "legacyMobile": {
+      "canvasWidth": 375,
+      "columns": 4,
+      "margin": 20,
+      "gutter": 12,
+      "columnWidthApprox": 75,
+      "contentWidth": 335
+    },
+    "spans": {
+      "oneColumn": "Small icons, chips, compact values, and micro labels.",
+      "twoColumns": "Action tiles, metric cards, and half-width content blocks.",
+      "threeColumns": "Asymmetric content blocks and image plus copy layouts.",
+      "fourColumns": "Hero, main cards, sheets, lists, and onboarding choices."
+    },
+    "rules": [
+      "Align primary content to outer grid margins.",
+      "Use the four-column parent grid before creating nested grids.",
+      "Images, cards, data, and buttons should snap to column edges where possible.",
+      "Use the 8px baseline rhythm for vertical alignment."
+    ]
+  },
+  "radius": {
+    "small": 8,
+    "thumbnail": 9,
+    "searchTile": 11,
+    "card": 18,
+    "sheet": 22,
+    "largeCard": 24,
+    "choice": 18,
+    "cta": 31,
+    "pill": 999
+  },
+  "radiusUsage": {
+    "small": "Micro bar, tiny chart blocks, and tight utility chips.",
+    "thumbnail": "44-48px food thumbnails and small image crops.",
+    "searchTile": "Search action tiles and compact square tools.",
+    "card": "Standard white cards, meal cards, rating cards, and challenge cards.",
+    "sheet": "Bottom sheet top corners and larger sheet-like surfaces.",
+    "largeCard": "Hero cards, scan containers, and subscription visual panels.",
+    "choice": "Onboarding choice cards and strong selection blocks.",
+    "cta": "Primary bottom CTA sized around 340 x 62.",
+    "pill": "Tags, segments, progress bars, and auto-sizing capsules."
+  },
+  "componentSize": {
+    "primaryButton": {
+      "width": 340,
+      "height": 62,
+      "radius": 31
+    },
+    "choiceCard": {
+      "width": 342,
+      "minHeight": 76,
+      "radius": 18,
+      "background": "#FAFAFA",
+      "border": "#DDDDDD",
+      "usage": "Onboarding gender / identity / strong choice cards in unselected state"
+    },
+    "optionListCard": {
+      "width": 326,
+      "minHeight": 76,
+      "radius": 18,
+      "background": "#FAFAFA",
+      "border": "#ECECEC",
+      "text": "#2F3F57",
+      "usage": "Newer startup/onboarding option rows in unselected state"
+    },
+    "mbeIcon": {
+      "width": 40,
+      "height": 40
+    },
+    "foodThumb": {
+      "small": 44,
+      "large": 72
+    },
+    "circleAction": {
+      "width": 36,
+      "height": 36
+    },
+    "tabBar": {
+      "height": 92,
+      "itemCount": 4
+    }
+  },
+  "bars": {
+    "onboardingProgress": {
+      "width": 132,
+      "height": 4,
+      "radius": 2,
+      "track": "#E6E7EB",
+      "fill": "#05B100"
+    },
+    "macroProgress": {
+      "height": 10,
+      "radius": 999
+    },
+    "challengeProgress": {
+      "height": 10,
+      "radius": 999,
+      "track": "#F0F0F5",
+      "fill": "#FF7109"
+    },
+    "homeIndicator": {
+      "width": 140,
+      "height": 5,
+      "bottom": 9
+    }
+  },
+  "appStyleDirections": {
+    "chinaHeadHealthCards": "China-market health, diet, weight management, home summary, and plan cards.",
+    "aiScanPhotoFirst": "Image-first AI food scan, barcode scan, recognition results, and subscription hero.",
+    "dataDenseMacroTracker": "Nutrition diary, macro/micronutrient detail, and advanced data pages.",
+    "lifestyleCoachSoftPremium": "Soft coaching, empty states, plan explanation, and trust-building conversion pages.",
+    "gamifiedChallengeBright": "Challenges, streaks, rewards, ratings, and completion feedback.",
+    "compactConversionFit": "375x667 small-screen onboarding, paywall lead-in, and dense modals."
+  },
+  "icon": {
+    "families": {
+      "creamBadgeSystem": "Cream circular badge, thick dark rounded outline, polished flat warm fills, split into action, emotion, food, packaged food, body, profile, and meal-data subfamilies.",
+      "utilityLineSystem": "2.4-2.8px rounded stroke icons with optional pale green active fill.",
+      "soft3dFoodBadge": "Soft clay-style food badge with consistent lighting and transparent asset output.",
+      "nutritionDataGlyph": "Semantic color badge with white inner glyph for macro and nutrient data.",
+      "gamifiedBadge": "Shield, medal, ribbon, or coin-style reward icon with subtle dimensionality.",
+      "scanOverlayUi": "Scan brackets, recognition dots, floating labels, and translucent result cards over food imagery.",
+      "editorialSpotIllustration": "120-220px polished illustration for empty states and plan explanation."
+    },
+    "detailedFamilies": {
+      "creamBadgeSystem": {
+        "base": {
+          "shape": "circle",
+          "background": "#FFF2D8",
+          "baseOutline": {
+            "default": "none",
+            "optionalStandalone": "1-2px #111111"
+          },
+          "contentOutline": {
+            "color": "#111111",
+            "displayStrokeWidth": [2.4, 3],
+            "sourceStrokeWidth": {
+              "at256": [6, 8],
+              "at512": [12, 16]
+            },
+            "cap": "round",
+            "join": "round"
+          },
+          "sourceSizes": [256, 512],
+          "exportSizes": [40, 56, 72, 96],
+          "safeAreaRatio": [0.6, 0.7],
+          "fillColors": ["#05B100", "#FF7109", "#FFBA00", "#5BB9EC", "#FF8E72", "#FF5B4F", "#FFFFFF", "#FFF8EC"],
+          "shapeCorners": {
+            "smallInnerBlocks": "4-8px",
+            "organicAvatarFood": "rounded organic curves",
+            "chartSegments": "rounded when simplified"
+          },
+          "renderStyle": "flat warm fills, no text, no emoji, transparent outside the badge"
+        },
+        "subFamilies": {
+          "actionMotivation": {
+            "subjects": ["rocket", "thumbs-up", "trophy", "lightbulb", "upward chart", "heart hands"],
+            "useCases": ["startup motivation", "onboarding completion", "positive coaching", "reward moments"]
+          },
+          "emotionFace": {
+            "subjects": ["happy face", "thinking face", "tired face", "sleepy face", "unsure face", "proud face"],
+            "useCases": ["choice screens", "feedback states", "friendly coaching", "rating prompts"]
+          },
+          "foodObject": {
+            "subjects": ["donut", "burger", "chicken leg", "steak", "noodle bowl", "rice bowl", "egg", "cheese", "bread", "chocolate bar", "fruit trio", "vegetable bundle", "wheat"],
+            "useCases": ["food category", "diet choice", "no-photo placeholder", "meal preference"]
+          },
+          "packagedFood": {
+            "subjects": ["generic soda can", "snack bag", "fries carton", "milk carton", "salt shaker", "chocolate wrapper", "chips bag"],
+            "useCases": ["packaged food category", "barcode / grocery choices", "warning or caution context"]
+          },
+          "bodyHealth": {
+            "subjects": ["torso", "abdomen", "muscle arm", "heart", "blood drop", "bathroom scale", "warning triangle", "no-entry symbol"],
+            "useCases": ["body goal", "health marker", "measurement", "restriction or warning"]
+          },
+          "profileIdentity": {
+            "subjects": ["male avatar", "female avatar", "neutral avatar", "friendly flower identity symbol"],
+            "useCases": ["onboarding identity choice", "profile setup", "persona / coach avatar"]
+          },
+          "mealData": {
+            "subjects": ["plate with fork and knife", "checklist", "pie chart", "open nutrition book", "balance scale", "meal cycle arrows"],
+            "useCases": ["meal plan", "diary logging", "nutrition education", "macro summary"]
+          }
+        }
+      },
+      "utilityLineSystem": {
+        "viewBox": 24,
+        "strokeWidthRange": [2.4, 2.8],
+        "cap": "round",
+        "join": "round",
+        "subjects": ["back", "search", "scan", "barcode", "microphone", "copy", "bookmark", "calendar", "plus", "check", "close", "filter", "tab"],
+        "activeColor": "#05B100",
+        "inactiveColor": "#C9C9C9",
+        "neutralColor": "#253241"
+      },
+      "searchActionTile": {
+        "container": {
+          "shape": "rounded square",
+          "height": 90,
+          "radius": "11-20px",
+          "fills": {
+            "scan": "#C8CAFF",
+            "barcode": "#B8EFBD",
+            "sayFood": "#FFEDBA",
+            "quickLog": "#C4E7F8"
+          }
+        },
+        "icon": {
+          "color": "#202020",
+          "strokeWidthRange": [2.4, 3],
+          "contentStyle": "dark line or filled symbol centered above label"
+        },
+        "useCases": ["Scan Food", "Barcode Scan", "Say Food", "Quick Log"]
+      },
+      "nutritionDataGlyph": {
+        "containerShapes": ["rounded square", "circle", "pill"],
+        "subjectScale": "18px to 28px",
+        "radiusRange": [5, 10],
+        "glyphColor": "#FFFFFF",
+        "semanticColors": {
+          "protein": "#5BB9EC",
+          "carbs": "#FFC25A",
+          "fat": "#FF5B4F",
+          "fiber": "#05B100",
+          "water": "#5BB9EC"
+        }
+      },
+      "soft3dFoodBadge": {
+        "look": "soft clay-style food object with subtle studio lighting",
+        "subjects": ["egg", "avocado", "salad bowl", "chicken", "rice", "water"],
+        "baseSurface": "pale green or cream circular / squircle base"
+      },
+      "gamifiedBadge": {
+        "bases": ["shield", "medal", "laurel", "ribbon", "coin"],
+        "palette": ["#05B100", "#B8F66A", "#FFBA00", "#FF7109", "#FFFFFF", "#253241"],
+        "sizeRange": [64, 96]
+      },
+      "flatHeroIcon": {
+        "subjects": ["flame", "streak", "large badge", "trophy", "progress symbol"],
+        "outline": "none or subtle internal highlight only",
+        "style": "large flat silhouette with 1-2 internal fill layers",
+        "palette": {
+          "streak": ["#FF7109", "#FF9B2F", "#FFEC8A"],
+          "badge": ["#05B100", "#B8F66A", "#FFFFFF", "#9BA5A0"]
+        },
+        "useCases": ["encouragement screen", "monthly challenge", "progress hero", "badges earned"]
+      },
+      "scanOverlayUi": {
+        "pieces": ["scan corners", "focus dot", "floating food label", "recognition card", "macro pill"],
+        "usage": ["AI scan hero", "camera recognition", "subscription scan value proposition"]
+      },
+      "editorialSpotIllustration": {
+        "sizeRange": [120, 220],
+        "subjects": ["empty meal log", "weekly plan", "healthy habit", "food search no result"],
+        "style": "clean vector-like illustration with subtle depth and generous whitespace"
+      }
+    },
+    "production": {
+      "simpleUtility": "SVG symbol or asset SVG.",
+      "complexAsset": "Generate concept with gpt-image-2, then clean up into SVG/PNG product asset.",
+      "minimumChecks": ["20px", "24px", "40px", "72px"]
+    },
+    "strokeWidth": {
+      "functional": 2.6,
+      "back": 3
+    }
+  },
+  "imagery": {
+    "foodThumbnail": {
+      "crop": "square",
+      "radius": "8-12px",
+      "tone": "real, bright, appetizing, recognizable"
+    },
+    "hero": {
+      "crop": "full-bleed or large rounded image",
+      "tone": "actual product/food content, not abstract atmosphere"
+    }
+  }
+}

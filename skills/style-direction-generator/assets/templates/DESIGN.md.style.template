@@ -1,0 +1,185 @@
+# DESIGN.md Style Seed
+
+## Visual Theme & Atmosphere
+
+Describe the product mood, density, emotional tone, and trust level.
+
+## Reference Image Translation
+
+- Source role:
+- Keep:
+- Adapt:
+- Avoid:
+- Product-fit notes:
+
+## Style Pack
+
+- Selected pack:
+- Match confidence:
+- Retained rules:
+- Adapted rules:
+- Blocked rules:
+
+## Style Match Score
+
+- Total score:
+- Confidence:
+- Hard gates passed / failed:
+- Anti-patterns avoided:
+
+## Rule Pack Overlays
+
+- Base visual pack:
+- Platform layer:
+- Feature layer:
+- Texture / warmth layer:
+- Asset layer:
+- Adopted rules:
+- Blocked rules:
+- Reason:
+
+## Brand Foundation
+
+- Purpose:
+- Promise:
+- Personality:
+- Voice:
+- Positioning:
+
+## Color Roles
+
+- Background:
+- Surface:
+- Primary:
+- Secondary:
+- Success:
+- Warning:
+- Error:
+- Text primary:
+- Text secondary:
+- Border:
+
+## Typography
+
+- Font family:
+- Display:
+- Title:
+- Body:
+- Caption:
+- Numeric:
+
+## Layout & Density
+
+- Grid:
+- Spacing:
+- Screen density:
+- Content grouping:
+- iOS 26 layout translation:
+- Floating controls:
+- Touch targets:
+
+## Component Styling
+
+- Buttons:
+- Cards:
+- Inputs:
+- Tabs / Chips:
+- Lists:
+- Navigation:
+- Charts:
+- Empty states:
+
+## Icon System
+
+- Reference sources:
+- Search terms:
+- Family:
+- Stroke / fill:
+- Grid and sizes:
+- Tab icons:
+- Functional icons:
+- Badge / sticker icons:
+- States:
+- Pairing rules:
+- Avoid:
+
+## AI Native UI
+
+- Applies:
+- AI entry point:
+- Recommendation / generation explanation:
+- User control actions:
+- AI output states:
+- Safety / uncertainty rules:
+- What not to AI-brand:
+
+## Illustration / Photo
+
+- Illustration style:
+- Photo style:
+- Naming rules:
+
+## Asset Style System
+
+- Asset role map:
+- Icon asset rules:
+- Illustration rules:
+- Sticker / badge rules:
+- Photo rules:
+- 3D / generated object rules:
+- Prompt guide:
+- Negative constraints:
+- Naming / export rules:
+- Handoff target:
+
+## Asset License Risk
+
+- Reference-only sources:
+- Approved direct-use assets:
+- Unknown / high-risk sources:
+- Attribution or license checks needed:
+- Replacement plan:
+
+## Motion Handoff
+
+- Motion mood:
+- Should feel:
+- Avoid:
+- Next workflow:
+
+## Do / Don't
+
+Do:
+
+- 
+
+Don't:
+
+- 
+
+## Accessibility & Inclusion
+
+- Contrast:
+- Touch targets:
+- Text sizing:
+- Color-only meaning:
+- Inclusive imagery:
+- AI asset negative constraints:
+- Glass / blur / texture risk:
+- Required revisions:
+
+## Style Acceptance
+
+- Reference-first passed:
+- Score passed:
+- Anti-patterns rejected:
+- Accessibility style gate passed:
+- Asset license risk handled:
+- Product-fit passed:
+- Downstream workflow:
+
+## Agent Prompt Guide
+
+Use this style when generating product UI:
+
+- 

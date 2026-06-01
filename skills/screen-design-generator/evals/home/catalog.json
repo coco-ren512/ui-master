@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "pageType": "home",
+  "cases": [
+    {
+      "id": "fintech-wallet-home",
+      "file": "case-fintech-wallet-home.md",
+      "industry": "fintech-payments",
+      "focus": "信任、资产概览、快捷操作"
+    },
+    {
+      "id": "wellness-tracker-home",
+      "file": "case-wellness-tracker-home.md",
+      "industry": "health-wellness",
+      "focus": "健康状态、记录任务、权限说明"
+    },
+    {
+      "id": "ai-companion-home",
+      "file": "case-ai-companion-home.md",
+      "industry": "ai-productivity",
+      "focus": "今日计划、陪伴语气、任务入口"
+    }
+  ]
+}

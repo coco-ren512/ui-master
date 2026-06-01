@@ -1,0 +1,12 @@
+{
+  "section": "empty-state",
+  "parentPlaceholder": "{{parentId}}",
+  "operations": [
+    "empty=I(\"{{parentId}}\",{type:\"frame\",name:\"Empty State\",layout:\"vertical\",gap:12,padding:22,width:\"fill_container\",cornerRadius:24,fill:\"$color.surface.card\",strokeColor:\"$color.border.subtle\",strokeThickness:1})",
+    "art=I(empty,{type:\"frame\",name:\"Illustration Placeholder\",width:\"fill_container\",height:120,cornerRadius:20,fill:\"$color.surface.subtle\"})",
+    "title=I(empty,{type:\"text\",content:\"{{title}}\",fontSize:20,fontWeight:\"semibold\",textColor:\"$color.text.primary\"})",
+    "body=I(empty,{type:\"text\",content:\"{{body}}\",fontSize:14,textColor:\"$color.text.secondary\"})",
+    "button=I(empty,{type:\"frame\",name:\"Secondary Button\",layout:\"horizontal\",padding:12,width:\"fill_container\",height:44,cornerRadius:14,fill:\"$color.action.primary\"})",
+    "label=I(button,{type:\"text\",content:\"{{buttonLabel}}\",fontSize:15,fontWeight:\"semibold\",textColor:\"$color.text.onAction\"})"
+  ]
+}

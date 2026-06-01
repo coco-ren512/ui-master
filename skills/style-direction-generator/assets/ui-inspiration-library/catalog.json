@@ -1,0 +1,176 @@
+{
+  "version": "0.1.0",
+  "purpose": "UI style inspiration references for product visual direction.",
+  "copyright_note": "No third-party images are bundled. Cards store source URLs, optional local paths, tags, and style notes.",
+  "source_sites": [
+    "https://www.behance.net/search/projects/app%20UI?tracking_source=typeahead_search_direct",
+    "https://dribbble.com/search/ui"
+  ],
+  "items": [
+    {
+      "slug": "soft-health-dashboard",
+      "title": "Soft Health Dashboard",
+      "source": "dribbble",
+      "category": "Health",
+      "query": "app UI",
+      "visual_tags": [
+        "soft-gradient",
+        "rounded-card",
+        "dashboard"
+      ],
+      "card": "items/soft-health-dashboard.md"
+    },
+    {
+      "slug": "editorial-wellness-onboarding",
+      "title": "Editorial Wellness Onboarding",
+      "source": "behance",
+      "category": "Wellness",
+      "query": "app UI",
+      "visual_tags": [
+        "editorial-layout",
+        "warm-neutral",
+        "soft-human-illustration"
+      ],
+      "card": "items/editorial-wellness-onboarding.md"
+    },
+    {
+      "slug": "premium-analytics-mobile",
+      "title": "Premium Analytics Mobile",
+      "source": "dribbble",
+      "category": "Analytics",
+      "query": "ui",
+      "visual_tags": [
+        "dark-surface",
+        "metric-card",
+        "high-contrast-chart"
+      ],
+      "card": "items/premium-analytics-mobile.md"
+    },
+    {
+      "slug": "brand-led-telehealth-app",
+      "title": "Brand-led Telehealth App",
+      "source": "behance",
+      "category": "Medical",
+      "query": "app UI",
+      "visual_tags": [
+        "clinical-trust",
+        "service-hub",
+        "doctor-card",
+        "brand-system"
+      ],
+      "card": "items/brand-led-telehealth-app.md"
+    },
+    {
+      "slug": "food-diary-visual-system",
+      "title": "Food Diary Visual System",
+      "source": "behance",
+      "category": "Nutrition",
+      "query": "app UI food tracker",
+      "visual_tags": [
+        "food-diary",
+        "fresh-accent",
+        "meal-card",
+        "nutrition-chip"
+      ],
+      "card": "items/food-diary-visual-system.md"
+    },
+    {
+      "slug": "three-d-wellness-coach-onboarding",
+      "title": "3D Wellness Coach Onboarding",
+      "source": "behance",
+      "category": "Wellness",
+      "query": "app UI wellness onboarding",
+      "visual_tags": [
+        "3d-illustration",
+        "pastel-gradient",
+        "onboarding",
+        "goal-choice"
+      ],
+      "card": "items/three-d-wellness-coach-onboarding.md"
+    },
+    {
+      "slug": "calm-medical-booking-interface",
+      "title": "Calm Medical Booking Interface",
+      "source": "behance",
+      "category": "Medical",
+      "query": "medical app UI",
+      "visual_tags": [
+        "booking-flow",
+        "time-slot-chip",
+        "clinical-clean",
+        "calm-surface"
+      ],
+      "card": "items/calm-medical-booking-interface.md"
+    },
+    {
+      "slug": "lifestyle-nutrition-app-ui",
+      "title": "Lifestyle Nutrition App UI",
+      "source": "behance",
+      "category": "Nutrition",
+      "query": "nutrition app UI",
+      "visual_tags": [
+        "editorial-content",
+        "recipe-card",
+        "warm-neutral",
+        "food-photo"
+      ],
+      "card": "items/lifestyle-nutrition-app-ui.md"
+    },
+    {
+      "slug": "rounded-nutrition-tracker",
+      "title": "Rounded Nutrition Tracker",
+      "source": "dribbble",
+      "category": "Nutrition",
+      "query": "nutrition tracker UI",
+      "visual_tags": [
+        "rounded-card",
+        "macro-chip",
+        "quick-add",
+        "food-row"
+      ],
+      "card": "items/rounded-nutrition-tracker.md"
+    },
+    {
+      "slug": "fitness-progress-rings",
+      "title": "Fitness Progress Rings",
+      "source": "dribbble",
+      "category": "Fitness",
+      "query": "fitness app UI",
+      "visual_tags": [
+        "progress-ring",
+        "stat-card",
+        "achievement-badge",
+        "count-up"
+      ],
+      "card": "items/fitness-progress-rings.md"
+    },
+    {
+      "slug": "wearable-data-dark-dashboard",
+      "title": "Wearable Data Dark Dashboard",
+      "source": "dribbble",
+      "category": "Analytics",
+      "query": "wearable analytics UI",
+      "visual_tags": [
+        "dark-surface",
+        "metric-card",
+        "trend-chart",
+        "premium-performance"
+      ],
+      "card": "items/wearable-data-dark-dashboard.md"
+    },
+    {
+      "slug": "medication-reminder-cards",
+      "title": "Medication Reminder Cards",
+      "source": "dribbble",
+      "category": "Medical",
+      "query": "medication app UI",
+      "visual_tags": [
+        "reminder-card",
+        "timeline-row",
+        "status-color",
+        "medical-glyph"
+      ],
+      "card": "items/medication-reminder-cards.md"
+    }
+  ]
+}

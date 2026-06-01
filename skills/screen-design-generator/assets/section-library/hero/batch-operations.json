@@ -1,0 +1,11 @@
+{
+  "section": "hero",
+  "parentPlaceholder": "{{parentId}}",
+  "operations": [
+    "hero=I(\"{{parentId}}\",{type:\"frame\",name:\"Hero\",layout:\"vertical\",gap:12,padding:20,width:\"fill_container\",cornerRadius:24,fill:\"$color.surface.hero\"})",
+    "eyebrow=I(hero,{type:\"text\",content:\"{{eyebrow}}\",fontSize:13,textColor:\"$color.text.secondary\"})",
+    "headline=I(hero,{type:\"text\",content:\"{{headline}}\",fontSize:28,fontWeight:\"semibold\",textColor:\"$color.text.primary\"})",
+    "metric=I(hero,{type:\"text\",content:\"{{metric}}\",fontSize:44,fontWeight:\"bold\",textColor:\"$color.action.primary\"})",
+    "support=I(hero,{type:\"text\",content:\"{{supportingText}}\",fontSize:15,textColor:\"$color.text.secondary\"})"
+  ]
+}

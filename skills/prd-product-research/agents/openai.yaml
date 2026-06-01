@@ -1,0 +1,7 @@
+interface:
+  display_name: "PRD Product Research"
+  short_description: "Turn PRDs and product ideas into structured research briefs."
+  brand_color: "#2563EB"
+  default_prompt: "Use $prd-product-research to turn this PRD or product idea into a Product Research Brief, gap report, and optional competitor quick scan."
+policy:
+  allow_implicit_invocation: true

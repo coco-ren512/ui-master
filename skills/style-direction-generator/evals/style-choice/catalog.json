@@ -1,0 +1,70 @@
+{
+  "version": "0.1.0",
+  "purpose": "Lightweight fixtures for checking whether style-direction-generator chooses reasonable style directions.",
+  "cases": [
+    {
+      "slug": "young-social-interest-pods",
+      "file": "young-social-interest-pods.md",
+      "expected_primary": "social-spark-genz",
+      "expected_secondary": "tactile-human-warmth",
+      "expected_overlays": ["asset-style-generator", "ai-native-ui"],
+      "must_avoid": ["clinical-gray-for-youth", "over-corporate-saas"]
+    },
+    {
+      "slug": "ai-study-companion",
+      "file": "ai-study-companion.md",
+      "expected_primary": "pastel-ai-learning",
+      "expected_secondary": "soft-mascot-coach",
+      "expected_overlays": ["ai-native-ui", "asset-style-generator"],
+      "must_avoid": ["ai-gloss-template", "childish-gamification"]
+    },
+    {
+      "slug": "clinical-appointment-booking",
+      "file": "clinical-appointment-booking.md",
+      "expected_primary": "calm-clinical-human",
+      "expected_secondary": "none",
+      "expected_overlays": ["asset-style-generator"],
+      "must_avoid": ["neo-pop-utility", "childish-gamification", "low-contrast-pastel"]
+    },
+    {
+      "slug": "photo-led-local-discovery",
+      "file": "photo-led-local-discovery.md",
+      "expected_primary": "photo-led-lifestyle",
+      "expected_secondary": "airy-liquid-ios",
+      "expected_overlays": ["asset-style-generator"],
+      "must_avoid": ["pinterest-collage-chaos", "low-contrast-pastel", "over-corporate-saas"]
+    },
+    {
+      "slug": "ai-agent-task-command",
+      "file": "ai-agent-task-command.md",
+      "expected_primary": "glass-agent-command",
+      "expected_secondary": "bento-productivity",
+      "expected_overlays": ["ai-native-ui", "asset-style-generator"],
+      "must_avoid": ["ai-gloss-template", "over-corporate-saas", "low-contrast-pastel"]
+    },
+    {
+      "slug": "fintech-subscription-wallet",
+      "file": "fintech-subscription-wallet.md",
+      "expected_primary": "trust-fintech-clean",
+      "expected_secondary": "bright-safety-utility",
+      "expected_overlays": ["asset-style-generator"],
+      "must_avoid": ["childish-gamification", "low-contrast-pastel", "ai-gloss-template"]
+    },
+    {
+      "slug": "camera-social-checkin",
+      "file": "camera-social-checkin.md",
+      "expected_primary": "capsule-camera-social",
+      "expected_secondary": "social-spark-genz",
+      "expected_overlays": ["asset-style-generator"],
+      "must_avoid": ["pinterest-collage-chaos", "clinical-gray-for-youth", "low-contrast-pastel"]
+    },
+    {
+      "slug": "creator-template-tool",
+      "file": "creator-template-tool.md",
+      "expected_primary": "bright-colorblock-creator",
+      "expected_secondary": "dark-cinematic-creator",
+      "expected_overlays": ["ai-native-ui", "asset-style-generator"],
+      "must_avoid": ["ai-gloss-template", "pinterest-collage-chaos", "over-corporate-saas"]
+    }
+  ]
+}
